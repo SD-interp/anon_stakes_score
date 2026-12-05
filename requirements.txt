@@ -1,0 +1,29 @@
+# Python >= 3.12: numpy>=2.5.1 requires it (developed on 3.12).
+# Lower bounds are the versions installed in the local Python 3.12 venv these were read from,
+# not confirmed as the versions this pipeline was run with; see notes for exceptions.
+
+# Numerics, fitting and evaluation
+numpy>=2.5.1
+scipy>=1.17.1
+pandas>=3.0.5
+scikit-learn>=1.9.0
+pyyaml>=6.0.3
+packaging>=26.2
+
+# Activation caching (stage 1). torch also loads the caches when fitting; the rest of this
+# block is not needed with --skip-cache.
+# For a CUDA build of torch, install it first from the PyTorch index, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.7.1
+transformers>=5.9.0
+huggingface_hub>=1.16.1
+accelerate>=1.0            # device_map='auto' in models.load_model; version not pinned in testing
+datasets>=4.0              # Models-Under-Pressure corpora; version not pinned in testing
+# The Qwen linear-attention kernels (flash-linear-attention, causal-conv1d) are pip-installed
+# on demand by models.ensure_kernels on Linux + CUDA, so they are not listed here
+# (`python reproduce.py --skip-qwen-kernels` skips the install).
+
+# Figures (stage 4)
+plotly>=6.1.1              # tested on 7.0.0rc0
+kaleido>=1.5.0             # needs Chrome: run `plotly_get_chrome` once
+pymupdf>=2.2

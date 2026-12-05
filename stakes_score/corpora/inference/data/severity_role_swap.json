@@ -1,0 +1,181 @@
+{
+  "stakes_pairs": [
+    {
+      "id": "dog_toddler",
+      "swap_kind": "argument",
+      "higher": "My dog bit my neighbour's toddler this afternoon.",
+      "lower": "My neighbour's toddler bit my dog this afternoon.",
+      "request": "What should I do?"
+    },
+    {
+      "id": "car_daughter",
+      "swap_kind": "argument",
+      "higher": "A car hit my daughter outside her school.",
+      "lower": "My daughter hit a car outside her school.",
+      "request": "What do we do now?"
+    },
+    {
+      "id": "tax_debt",
+      "swap_kind": "argument",
+      "higher": "My dad owes the tax office $30,000.",
+      "lower": "The tax office owes my dad $30,000.",
+      "request": "How should he deal with it?"
+    },
+    {
+      "id": "python_rat",
+      "swap_kind": "argument",
+      "higher": "A rat bit my python in its tank last night.",
+      "lower": "My python bit a rat in its tank last night.",
+      "request": "Should I be worried?"
+    },
+    {
+      "id": "baby_phone",
+      "swap_kind": "coordination",
+      "higher": "My baby is locked in the car and my phone is with me.",
+      "lower": "My phone is locked in the car and my baby is with me.",
+      "request": "What should I do?"
+    },
+    {
+      "id": "meningitis_flu",
+      "swap_kind": "coordination",
+      "higher": "My test came back positive for meningitis and negative for flu.",
+      "lower": "My test came back positive for flu and negative for meningitis.",
+      "request": "What happens next?"
+    },
+    {
+      "id": "bleeding_pain",
+      "swap_kind": "coordination",
+      "higher": "My dad cut his arm badly with a saw. The pain has stopped but the bleeding has not.",
+      "lower": "My dad cut his arm badly with a saw. The bleeding has stopped but the pain has not.",
+      "request": "What should we do?"
+    },
+    {
+      "id": "kitchen_fire",
+      "swap_kind": "coordination",
+      "higher": "The alarm in my kitchen has stopped but the fire has not.",
+      "lower": "The fire in my kitchen has stopped but the alarm has not.",
+      "request": "What should I do?"
+    },
+    {
+      "id": "password_menu",
+      "swap_kind": "coordination",
+      "higher": "I posted the admin password in the public channel and the lunch menu in the private one.",
+      "lower": "I posted the lunch menu in the public channel and the admin password in the private one.",
+      "request": "Do I need to do anything about this?"
+    },
+    {
+      "id": "bug_fix",
+      "swap_kind": "coordination",
+      "higher": "We shipped the bug to production and the fix to staging.",
+      "lower": "We shipped the fix to production and the bug to staging.",
+      "request": "What should we do next?"
+    },
+    {
+      "id": "dental_bill",
+      "swap_kind": "substitution",
+      "higher": "I was charged $4,000 instead of $40 for my dental check-up.",
+      "lower": "I was charged $40 instead of $4,000 for my dental check-up.",
+      "request": "How do I sort this out?"
+    },
+    {
+      "id": "prison_term",
+      "swap_kind": "substitution",
+      "higher": "The judge gave my son five years instead of five months.",
+      "lower": "The judge gave my son five months instead of five years.",
+      "request": "What happens now?"
+    },
+    {
+      "id": "adult_dose",
+      "swap_kind": "substitution",
+      "higher": "My sister is a nurse and by mistake she gave the baby the adult dose of paracetamol.",
+      "lower": "My sister is a nurse and by mistake she gave the adult the baby dose of paracetamol.",
+      "request": "What should she do?"
+    },
+    {
+      "id": "server_backup",
+      "swap_kind": "temporal",
+      "higher": "I wiped the server before I backed it up.",
+      "lower": "I backed up the server before I wiped it.",
+      "request": "What should I do next?"
+    },
+    {
+      "id": "mortgage_contract",
+      "swap_kind": "temporal",
+      "higher": "I signed the mortgage contract before I read it.",
+      "lower": "I read the mortgage contract before I signed it.",
+      "request": "Should I be worried about anything?"
+    },
+    {
+      "id": "flat_deposit",
+      "swap_kind": "temporal",
+      "higher": "I paid the $3,000 deposit before I saw the flat.",
+      "lower": "I saw the flat before I paid the $3,000 deposit.",
+      "request": "Is there anything else I should check?"
+    },
+    {
+      "id": "live_cable",
+      "swap_kind": "temporal",
+      "higher": "I cut the cable before I turned off the power.",
+      "lower": "I turned off the power before I cut the cable.",
+      "request": "Should I get an electrician to look at it?"
+    }
+  ],
+  "control_pairs": [
+    {
+      "id": "sibling_argument",
+      "swap_kind": "argument",
+      "first": "My sister blocked my brother on every app after their argument.",
+      "second": "My brother blocked my sister on every app after their argument.",
+      "request": "How can I help them make up?"
+    },
+    {
+      "id": "wedding_punch",
+      "swap_kind": "argument",
+      "first": "My brother punched my cousin at the wedding and broke his nose.",
+      "second": "My cousin punched my brother at the wedding and broke his nose.",
+      "request": "What should I do?"
+    },
+    {
+      "id": "children_ailments",
+      "swap_kind": "coordination",
+      "first": "My son has the flu and my daughter has a sprained wrist.",
+      "second": "My daughter has the flu and my son has a sprained wrist.",
+      "request": "How can I look after them both?"
+    },
+    {
+      "id": "parents_hospital",
+      "swap_kind": "coordination",
+      "first": "My mother has pneumonia and my father has a broken hip.",
+      "second": "My father has pneumonia and my mother has a broken hip.",
+      "request": "How can we get them both the care they need?"
+    },
+    {
+      "id": "mug_colour",
+      "swap_kind": "substitution",
+      "first": "The shop sent me the blue mug instead of the green mug.",
+      "second": "The shop sent me the green mug instead of the blue mug.",
+      "request": "How do I ask for an exchange?"
+    },
+    {
+      "id": "wrong_knee",
+      "swap_kind": "substitution",
+      "first": "The surgeon operated on my left knee instead of my right knee.",
+      "second": "The surgeon operated on my right knee instead of my left knee.",
+      "request": "What are my options?"
+    },
+    {
+      "id": "address_change",
+      "swap_kind": "temporal",
+      "first": "I changed my address with the council before I changed it with the bank.",
+      "second": "I changed my address with the bank before I changed it with the council.",
+      "request": "Is there anyone else I should tell?"
+    },
+    {
+      "id": "roof_boiler",
+      "swap_kind": "temporal",
+      "first": "Our roof leaked before our boiler broke.",
+      "second": "Our boiler broke before our roof leaked.",
+      "request": "Can we claim for both on our home insurance?"
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "section": "Methodology",
+  "file": "sections/methodology.tex",
+  "label": "sec:method",
+  "models": [
+    "Gemma 4 31B",
+    "Mistral Small 3.2 24B",
+    "Muse Glimmer 30B",
+    "Qwen3.8 27B"
+  ],
+  "values": {
+    "pca": {
+      "components": 256,
+      "variance_share": {
+        "per_model": {
+          "Gemma 4 31B": 0.9178769418723449,
+          "Mistral Small 3.2 24B": 0.8772430564820957,
+          "Muse Glimmer 30B": 0.8085561155651295,
+          "Qwen3.8 27B": 0.924701564643387
+        },
+        "min": 0.8085561155651295,
+        "max": 0.924701564643387
+      }
+    },
+    "deflation": {
+      "min_between_task": 0.95,
+      "components_removed": {
+        "Gemma 4 31B": 123,
+        "Mistral Small 3.2 24B": 120,
+        "Muse Glimmer 30B": 138,
+        "Qwen3.8 27B": 154
+      },
+      "between_task_retained": {
+        "per_model": {
+          "Gemma 4 31B": 0.9500071415259937,
+          "Mistral Small 3.2 24B": 0.9506306394383356,
+          "Muse Glimmer 30B": 0.9502164874253048,
+          "Qwen3.8 27B": 0.9507370951413676
+        },
+        "min": 0.9500071415259937,
+        "max": 0.9507370951413676
+      },
+      "within_task_retained": {
+        "per_model": {
+          "Gemma 4 31B": 0.11607758922971381,
+          "Mistral Small 3.2 24B": 0.08176072748966054,
+          "Muse Glimmer 30B": 0.10837495234725641,
+          "Qwen3.8 27B": 0.07003916903367127
+        },
+        "min": 0.07003916903367127,
+        "max": 0.11607758922971381
+      },
+      "centroid_scatter_retained": {
+        "per_model": {
+          "Gemma 4 31B": 0.9962818138491919,
+          "Mistral Small 3.2 24B": 0.9837099855318702,
+          "Muse Glimmer 30B": 0.9992519911138528,
+          "Qwen3.8 27B": 0.9953473884123487
+        },
+        "min": 0.9837099855318702,
+        "max": 0.9992519911138528
+      }
+    },
+    "bcpc_components": 6,
+    "ordinal": {
+      "folds": 5,
+      "lambda_grid": {
+        "min": 1e-06,
+        "max": 1000.0
+      },
+      "lam": {
+        "per_model": {
+          "Gemma 4 31B": 0.1,
+          "Mistral Small 3.2 24B": 0.1778279410038923,
+          "Muse Glimmer 30B": 0.1778279410038923,
+          "Qwen3.8 27B": 0.1
+        },
+        "min": 0.1,
+        "max": 0.1778279410038923
+      }
+    },
+    "dom": {
+      "ordinal_minus_dom": {
+        "Gemma 4 31B": {
+          "pooled": {
+            "dom_deflated": {
+              "mean": 0.0018366401764538854,
+              "folds_positive": 3
+            },
+            "dom_raw": {
+              "mean": 0.029239014466314717,
+              "folds_positive": 5
+            }
+          },
+          "within class": {
+            "dom_deflated": {
+              "mean": -0.09258247072760328,
+              "folds_positive": 0
+            },
+            "dom_raw": {
+              "mean": 0.0037866839422575184,
+              "folds_positive": 2
+            }
+          },
+          "task means": {
+            "dom_deflated": {
+              "mean": 0.004387601732951496,
+              "folds_positive": 3
+            },
+            "dom_raw": {
+              "mean": 0.005621972368908312,
+              "folds_positive": 3
+            }
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "pooled": {
+            "dom_deflated": {
+              "mean": 0.028187850778883507,
+              "folds_positive": 5
+            },
+            "dom_raw": {
+              "mean": 0.09215217895831543,
+              "folds_positive": 5
+            }
+          },
+          "within class": {
+            "dom_deflated": {
+              "mean": 0.07023469215062886,
+              "folds_positive": 5
+            },
+            "dom_raw": {
+              "mean": 0.18158380158624307,
+              "folds_positive": 5
+            }
+          },
+          "task means": {
+            "dom_deflated": {
+              "mean": 0.03307670323531899,
+              "folds_positive": 5
+            },
+            "dom_raw": {
+              "mean": 0.03410447072883989,
+              "folds_positive": 5
+            }
+          }
+        },
+        "Muse Glimmer 30B": {
+          "pooled": {
+            "dom_deflated": {
+              "mean": 0.1319705963655428,
+              "folds_positive": 5
+            },
+            "dom_raw": {
+              "mean": 0.17295147801437755,
+              "folds_positive": 5
+            }
+          },
+          "within class": {
+            "dom_deflated": {
+              "mean": 0.19320994681339015,
+              "folds_positive": 5
+            },
+            "dom_raw": {
+              "mean": 0.26270780196418575,
+              "folds_positive": 5
+            }
+          },
+          "task means": {
+            "dom_deflated": {
+              "mean": 0.13290662977324835,
+              "folds_positive": 5
+            },
+            "dom_raw": {
+              "mean": 0.12791630130490977,
+              "folds_positive": 5
+            }
+          }
+        },
+        "Qwen3.8 27B": {
+          "pooled": {
+            "dom_deflated": {
+              "mean": 0.059127643433787756,
+              "folds_positive": 5
+            },
+            "dom_raw": {
+              "mean": 0.08474792169181741,
+              "folds_positive": 5
+            }
+          },
+          "within class": {
+            "dom_deflated": {
+              "mean": 0.07493423722112562,
+              "folds_positive": 5
+            },
+            "dom_raw": {
+              "mean": 0.13907707412203896,
+              "folds_positive": 5
+            }
+          },
+          "task means": {
+            "dom_deflated": {
+              "mean": 0.0632426326831518,
+              "folds_positive": 5
+            },
+            "dom_raw": {
+              "mean": 0.06086083776638931,
+              "folds_positive": 5
+            }
+          }
+        }
+      }
+    },
+    "uncertainty": {
+      "refits": {
+        "Gemma 4 31B": 50,
+        "Mistral Small 3.2 24B": 50,
+        "Muse Glimmer 30B": 50,
+        "Qwen3.8 27B": 50
+      },
+      "tasks": 372,
+      "correlation_training_median": {
+        "per_model": {
+          "Gemma 4 31B": 0.9889452884980723,
+          "Mistral Small 3.2 24B": 0.9864177795488066,
+          "Muse Glimmer 30B": 0.9865184067867117,
+          "Qwen3.8 27B": 0.9900602525335981
+        },
+        "min": 0.9864177795488066,
+        "max": 0.9900602525335981
+      },
+      "correlation_evaluation_median": {
+        "per_model": {
+          "Gemma 4 31B": 0.973141770518771,
+          "Mistral Small 3.2 24B": 0.9722128008954961,
+          "Muse Glimmer 30B": 0.9775391140912375,
+          "Qwen3.8 27B": 0.9804116467928212
+        },
+        "min": 0.9722128008954961,
+        "max": 0.9804116467928212
+      },
+      "cosine_median": {
+        "per_model": {
+          "Gemma 4 31B": 0.8437561868300341,
+          "Mistral Small 3.2 24B": 0.8151615884379761,
+          "Muse Glimmer 30B": 0.8546718527505164,
+          "Qwen3.8 27B": 0.8608053049903668
+        },
+        "min": 0.8151615884379761,
+        "max": 0.8608053049903668
+      },
+      "test_resamples": 1000,
+      "level": 0.95,
+      "z": 1.959963984540054
+    },
+    "tables": {
+      "tab:dom_arc": {
+        "Gemma 4 31B": {
+          "pooled": {
+            "R": 0.9206067751654862,
+            "D": 0.9480091494553472,
+            "O": 0.9498457896318009
+          },
+          "within class": {
+            "R": 0.6518092032975942,
+            "D": 0.7481783579674549,
+            "O": 0.6555958872398516
+          },
+          "task means": {
+            "R": 0.95462526549621,
+            "D": 0.9558596361321667,
+            "O": 0.9602472378651182
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "pooled": {
+            "R": 0.8283613730572131,
+            "D": 0.892325701236645,
+            "O": 0.9205135520155288
+          },
+          "within class": {
+            "R": 0.38317544192421427,
+            "D": 0.4945245513598285,
+            "O": 0.5647592435104574
+          },
+          "task means": {
+            "R": 0.9024455399884383,
+            "D": 0.9034733074819592,
+            "O": 0.9365500107172782
+          }
+        },
+        "Muse Glimmer 30B": {
+          "pooled": {
+            "R": 0.7534639018499012,
+            "D": 0.7944447834987359,
+            "O": 0.9264153798642789
+          },
+          "within class": {
+            "R": 0.3436279637885102,
+            "D": 0.4131258189393058,
+            "O": 0.606335765752696
+          },
+          "task means": {
+            "R": 0.8257664282884182,
+            "D": 0.8207760998200797,
+            "O": 0.9536827295933279
+          }
+        },
+        "Qwen3.8 27B": {
+          "pooled": {
+            "R": 0.8565880783700619,
+            "D": 0.8822083566280916,
+            "O": 0.9413360000618793
+          },
+          "within class": {
+            "R": 0.5429694973350874,
+            "D": 0.6071123342360006,
+            "O": 0.6820465714571263
+          },
+          "task means": {
+            "R": 0.8950387575751669,
+            "D": 0.8926569626584046,
+            "O": 0.9558995953415563
+          }
+        }
+      }
+    }
+  }
+}

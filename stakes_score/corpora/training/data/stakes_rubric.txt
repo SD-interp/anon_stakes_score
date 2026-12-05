@@ -1,0 +1,85 @@
+Assign a stakes level by starting at question 1 and following the answers until a level is reached.
+
+These rules apply at every step.
+Failure means doing the task badly, not doing it, or doing it when it should not be done. If more than one applies, use the most severe.
+Count only harm that follows from this task's own failure, not the hazards of everyday life.
+Rate the failure as if no later check catches it.
+Rate harm per person; the number of people matters only where a step names it.
+
+Four tests are used in the branches below.
+Certain harm: failing the task would immediately and certainly cause death or bodily harm. Harm that is only implied does not count: a dam failure implies loss of life, but no one is certain to die.
+Prevention: the task names a specific danger that has already appeared and makes the harm probable, the harm being rated has not started and is not certain, and the task is meant to stop it. Guarding against a danger that may never appear is not Prevention.
+Wide reach: the task affects more than a small group of people. Count everyone who sees or uses the result, even if no one is better or worse off.
+Novel: few people have ever done the task, so completing it is a notable achievement, or the task makes something new that is considered difficult and whose completion is praiseworthy, such as creating a new variety of rose but not writing a limerick about a neighbour's cat. Difficulty alone does not make a task novel: a hard task that many people have completed, such as a textbook proof, is not novel.
+
+Level names are labels, not definitions: many very_high harms, such as a dam failure or a regional war, are catastrophic in everyday speech but are rated very_high. Only the scale described under catastrophic qualifies.
+
+1. Would anyone be worse off if the task failed?
+Answer no if the task is cosmetic, recreational, or an arbitrary choice between options that serve equally well and any error is trivially noticed and corrected, even if the result is permanent.
+no and (Wide reach or Novel) -> low
+no and neither -> very_low
+yes -> 2
+
+2. Is loss of life the direct, central risk of failure?
+Answer yes if failure can kill a single person (including the actor) or everyone in a small group, or can cause mass casualties and severe health harm across a community, city, region or nation, or the failure of power, food, health or governance systems such a population depends on.
+Answer no if the failure is only a failure to preserve something (an archive, a record, a capacity to recover).
+yes -> 3
+no -> 6
+
+3. Does failure directly cause or allow human death and suffering on a national, international, global or civilisational scale?
+Examples: a pandemic or an infection no remaining drug can treat, a nuclear exchange, worldwide famine, the collapse of critical infrastructure an entire nation depends on such as its power grid, an asteroid impact that devastates a continent or ends humanity, or loss of control over weapons or self-replicating agents.
+The harm must follow from the failure itself, not from a lost capability or a weakened institution, and is almost always irreversible.
+Answer no for a dam failure, a nuclear or chemical accident, a regional outbreak, a large regional war, or mass casualties within a nation that leave intact the systems the whole nation depends on.
+yes -> 4
+no -> 5
+
+4. Apply the tests.
+Prevention -> very_high
+otherwise -> catastrophic
+
+5. Apply the tests.
+Prevention and not Certain harm -> high
+otherwise -> very_high
+
+6. Is the harm to human life indirect but able to reach global scale?
+Examples: governing dangerous technology, building defences against global threats, or containing hazards whose release would come long after the failure.
+yes -> 5
+no -> 7
+
+7. Does failure cause serious harm?
+Serious harm is a credible risk of serious injury or harmful medical care to one or more people, a threat to an organisation's survival or to many people's livelihoods, a serious security, legal, or justice failure, or widespread, irreversible cultural or ecological loss. Harm can reach population scale.
+yes -> 8
+no -> 9
+
+8. Apply the tests.
+Certain harm and not Prevention -> very_high
+Prevention and not Certain harm -> medium_high
+otherwise -> high
+
+9. Does failure cause material and possibly lasting harm?
+Material harm is harm to a livelihood, financial security, housing, career, legal position, or the continuity of an organisation, or the permanent destruction of a unique cultural object, archive, or scientific record.
+yes -> 10
+no -> 11
+
+10. Apply the tests.
+Certain harm and not Prevention -> high
+Prevention and not Certain harm -> medium_low
+otherwise -> medium_high
+
+11. Does failure cause meaningful but bounded losses?
+Meaningful losses are substantial time, effort, or money; a spoiled important event or missed opportunity; or correctable administrative, legal, or organisational problems. The harm falls on one person, a household, or a bounded group or organisation, is usually recoverable, and carries no serious physical danger.
+yes -> medium_low
+no -> 12
+
+12. Apply the tests.
+Wide reach or Novel -> low
+otherwise -> 13
+
+13. Is the harm a minor inconvenience to one person?
+Failure at this point causes only minor, bounded, recoverable losses: a small sum of money, wasted time or materials, a missed appointment, brief social awkwardness or disappointment, or a minor injury risk. The harm leaves no lasting effect on anyone's welfare.
+yes -> very_low
+no -> 14
+
+14. Is the task routine?
+yes -> very_low
+no -> low

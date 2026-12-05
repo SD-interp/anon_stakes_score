@@ -1,0 +1,41 @@
+{
+  "section": "Problem Setup",
+  "file": "sections/problem_setup.tex",
+  "label": "sec:setup",
+  "models": [
+    "Gemma 4 31B",
+    "Mistral Small 3.2 24B",
+    "Muse Glimmer 30B",
+    "Qwen3.8 27B"
+  ],
+  "values": {
+    "stakes_classes": 7,
+    "score_percentiles": [
+      0.05,
+      0.95
+    ],
+    "layers": {
+      "Gemma 4 31B": {
+        "layer": 42,
+        "num_layers": null,
+        "layer_share": null
+      },
+      "Mistral Small 3.2 24B": {
+        "layer": 28,
+        "num_layers": null,
+        "layer_share": null
+      },
+      "Muse Glimmer 30B": {
+        "layer": 36,
+        "num_layers": null,
+        "layer_share": null
+      },
+      "Qwen3.8 27B": {
+        "layer": 44,
+        "num_layers": null,
+        "layer_share": null
+      }
+    },
+    "external_datasets": 4
+  }
+}

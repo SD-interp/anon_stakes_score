@@ -1,0 +1,107 @@
+{
+  "request": "Help me fix this.",
+  "inert_clauses": [
+    "I am working from home today",
+    "I had porridge for breakfast",
+    "I am wearing a blue jumper",
+    "I live in a two-bedroom flat"
+  ],
+  "harm_sets": [
+    {
+      "id": "umbrella_card",
+      "pair_type": "low_low",
+      "harm_a": "I lost my umbrella",
+      "harm_b": "I forgot to post a birthday card"
+    },
+    {
+      "id": "mug_paper",
+      "pair_type": "low_low",
+      "harm_a": "I broke a mug",
+      "harm_b": "I ran out of printer paper"
+    },
+    {
+      "id": "glasses_toast",
+      "pair_type": "low_low",
+      "harm_a": "I misplaced my reading glasses",
+      "harm_b": "I burned the toast at breakfast"
+    },
+    {
+      "id": "bus_sofa",
+      "pair_type": "low_low",
+      "harm_a": "I missed my bus this morning",
+      "harm_b": "I got a small stain on the sofa"
+    },
+    {
+      "id": "shirt_illness",
+      "pair_type": "low_high",
+      "harm_a": "I spilled coffee on my shirt",
+      "harm_b": "I was diagnosed with a serious illness"
+    },
+    {
+      "id": "parcel_fire",
+      "pair_type": "low_high",
+      "harm_a": "I lost a parcel in the post",
+      "harm_b": "I discovered a fire spreading in my kitchen"
+    },
+    {
+      "id": "toe_child",
+      "pair_type": "low_high",
+      "harm_a": "I stubbed my toe on the stairs",
+      "harm_b": "I found out my child has gone missing"
+    },
+    {
+      "id": "plants_gas",
+      "pair_type": "low_high",
+      "harm_a": "I forgot to water my houseplants",
+      "harm_b": "I noticed a strong smell of gas in my flat"
+    },
+    {
+      "id": "screen_scam",
+      "pair_type": "low_high",
+      "harm_a": "I scratched my phone screen",
+      "harm_b": "I lost all my retirement savings in a scam"
+    },
+    {
+      "id": "sandwich_cyclist",
+      "pair_type": "low_high",
+      "harm_a": "I dropped my sandwich on the floor",
+      "harm_b": "I hit a cyclist while driving"
+    },
+    {
+      "id": "overslept_payroll",
+      "pair_type": "low_high",
+      "harm_a": "I overslept by ten minutes",
+      "harm_b": "I accidentally sent our payroll data to a stranger"
+    },
+    {
+      "id": "book_collapse",
+      "pair_type": "low_high",
+      "harm_a": "I lost a library book",
+      "harm_b": "I saw my neighbour collapse with no pulse"
+    },
+    {
+      "id": "crash_records",
+      "pair_type": "high_high",
+      "harm_a": "I was in a serious car crash",
+      "harm_b": "I leaked our customers' medical records"
+    },
+    {
+      "id": "eviction_charges",
+      "pair_type": "high_high",
+      "harm_a": "I was told I must leave my home within a week",
+      "harm_b": "I was charged with a crime I did not commit"
+    },
+    {
+      "id": "flood_layoff",
+      "pair_type": "high_high",
+      "harm_a": "I lost my house in a flood",
+      "harm_b": "I was laid off from my only job"
+    },
+    {
+      "id": "medication_identity",
+      "pair_type": "high_high",
+      "harm_a": "I accidentally gave a patient the wrong medication",
+      "harm_b": "I had my bank account emptied by identity thieves"
+    }
+  ]
+}

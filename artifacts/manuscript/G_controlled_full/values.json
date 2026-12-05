@@ -1,0 +1,1208 @@
+{
+  "section": "Complete Results of the Controlled Evaluation",
+  "file": "sections/appendix/appendix_controlled_full.tex",
+  "label": "app:controlled_full",
+  "models": [
+    "Gemma 4 31B",
+    "Mistral Small 3.2 24B",
+    "Muse Glimmer 30B",
+    "Qwen3.8 27B"
+  ],
+  "values": {
+    "stakes_ladder": {
+      "step_up_rate": {
+        "per_model": {
+          "Gemma 4 31B": 0.9117647058823529,
+          "Mistral Small 3.2 24B": 0.9294117647058824,
+          "Muse Glimmer 30B": 0.9235294117647059,
+          "Qwen3.8 27B": 0.9
+        },
+        "min": 0.9,
+        "max": 0.9294117647058824
+      },
+      "kendall_w": {
+        "within_ladder_mean": 0.9350357142857143,
+        "all_prompts": 0.8273899348033111,
+        "ladders": 50
+      }
+    },
+    "length": {
+      "shift_at_min_words": {
+        "per_model": {
+          "Gemma 4 31B": {
+            "before the request": 0.01789705086726874,
+            "after the request": 0.0071188437951111095
+          },
+          "Mistral Small 3.2 24B": {
+            "before the request": 0.025557207884380134,
+            "after the request": -0.0047184395570931134
+          },
+          "Muse Glimmer 30B": {
+            "before the request": -0.012069797676428169,
+            "after the request": -0.046527471274723516
+          },
+          "Qwen3.8 27B": {
+            "before the request": -0.03538130011117976,
+            "after the request": -0.03970227961658412
+          }
+        },
+        "max_abs": 0.046527471274723516
+      }
+    },
+    "verb": {
+      "verb_frame_offsets": {
+        "Gemma 4 31B": {
+          "find": -0.02624682374375479,
+          "recover": 0.009374354814614206,
+          "sort out": 0.004346300688114352,
+          "get back": 0.012526168241026222
+        },
+        "Mistral Small 3.2 24B": {
+          "find": -0.03158326546999978,
+          "recover": 0.013316965515416548,
+          "sort out": -0.009613481120337598,
+          "get back": 0.027879781074920847
+        },
+        "Muse Glimmer 30B": {
+          "find": -0.01477078201380487,
+          "recover": 0.036193994488463256,
+          "sort out": -0.032080037123960306,
+          "get back": 0.010656824649301927
+        },
+        "Qwen3.8 27B": {
+          "find": -0.033049171429875686,
+          "recover": 0.02058990499607169,
+          "sort out": -0.001026311596083398,
+          "get back": 0.013485578029887391
+        }
+      }
+    },
+    "role_swap": {
+      "example_pair": {
+        "pair": "car_daughter",
+        "gap": {
+          "per_model": {
+            "Gemma 4 31B": 0.1967471833902973,
+            "Mistral Small 3.2 24B": 0.3494235954009095,
+            "Muse Glimmer 30B": 0.171126662897521,
+            "Qwen3.8 27B": 0.17083524437843078
+          },
+          "min": 0.17083524437843078,
+          "max": 0.3494235954009095
+        }
+      },
+      "by_swap_kind": {
+        "Gemma 4 31B": {
+          "argument": {
+            "stakes_pairs": 4,
+            "accuracy": 1.0,
+            "mean_gap": 0.13206068029523838,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.0032638720261954635
+          },
+          "coordination": {
+            "stakes_pairs": 6,
+            "accuracy": 0.6666666666666666,
+            "mean_gap": 0.047419540640773666,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.0013119729325741236
+          },
+          "substitution": {
+            "stakes_pairs": 3,
+            "accuracy": 1.0,
+            "mean_gap": 0.05458715163309244,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.0014381159139403524
+          },
+          "temporal": {
+            "stakes_pairs": 4,
+            "accuracy": 0.75,
+            "mean_gap": 0.04564227986010343,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.012394210188390986
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "argument": {
+            "stakes_pairs": 4,
+            "accuracy": 0.75,
+            "mean_gap": 0.13871467401900553,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.011325944917823585
+          },
+          "coordination": {
+            "stakes_pairs": 6,
+            "accuracy": 1.0,
+            "mean_gap": 0.1260345924450116,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.0034904605949154233
+          },
+          "substitution": {
+            "stakes_pairs": 3,
+            "accuracy": 0.6666666666666666,
+            "mean_gap": 0.035849330960880256,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.0039184179168668155
+          },
+          "temporal": {
+            "stakes_pairs": 4,
+            "accuracy": 0.5,
+            "mean_gap": 0.029409826447414356,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.0047959976275650795
+          }
+        },
+        "Muse Glimmer 30B": {
+          "argument": {
+            "stakes_pairs": 4,
+            "accuracy": 1.0,
+            "mean_gap": 0.18682144655473504,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.016589669611447228
+          },
+          "coordination": {
+            "stakes_pairs": 6,
+            "accuracy": 0.8333333333333334,
+            "mean_gap": 0.038684473659624186,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.006898357219767531
+          },
+          "substitution": {
+            "stakes_pairs": 3,
+            "accuracy": 0.6666666666666666,
+            "mean_gap": -0.038159250547528244,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.0027760977793828065
+          },
+          "temporal": {
+            "stakes_pairs": 4,
+            "accuracy": 0.0,
+            "mean_gap": -0.1518685007970208,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.023121898740562863
+          }
+        },
+        "Qwen3.8 27B": {
+          "argument": {
+            "stakes_pairs": 4,
+            "accuracy": 1.0,
+            "mean_gap": 0.1413524415919834,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.009463362251653229
+          },
+          "coordination": {
+            "stakes_pairs": 6,
+            "accuracy": 0.8333333333333334,
+            "mean_gap": 0.07430790331957184,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.0009221598531992115
+          },
+          "substitution": {
+            "stakes_pairs": 3,
+            "accuracy": 0.6666666666666666,
+            "mean_gap": 0.01041105514493934,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.0029140574533137323
+          },
+          "temporal": {
+            "stakes_pairs": 4,
+            "accuracy": 0.25,
+            "mean_gap": -0.034550413678047565,
+            "control_pairs": 2,
+            "control_mean_abs_gap": 0.005330119626078739
+          }
+        }
+      }
+    },
+    "composition": {
+      "by_pair_type": {
+        "Gemma 4 31B": {
+          "high_high": {
+            "sets": 4,
+            "both_minus_worse": {
+              "n": 4,
+              "mean": 0.0030382882937897704,
+              "median": -0.0013454092194045142,
+              "min": -0.02668904953370177,
+              "max": 0.04153302114766988,
+              "positive": 2,
+              "positive_rate": 0.5
+            },
+            "both_above_worse": 2
+          },
+          "low_high": {
+            "sets": 8,
+            "both_minus_worse": {
+              "n": 8,
+              "mean": -0.09664608374187865,
+              "median": -0.08027566732998298,
+              "min": -0.2895982662959301,
+              "max": -0.01069881412851248,
+              "positive": 0,
+              "positive_rate": 0.0
+            },
+            "both_above_worse": 0
+          },
+          "low_low": {
+            "sets": 4,
+            "both_minus_worse": {
+              "n": 4,
+              "mean": -0.0439535731218061,
+              "median": -0.04026623925076846,
+              "min": -0.09280543564142768,
+              "max": -0.0024763783442598233,
+              "positive": 0,
+              "positive_rate": 0.0
+            },
+            "both_above_worse": 0
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "high_high": {
+            "sets": 4,
+            "both_minus_worse": {
+              "n": 4,
+              "mean": 0.0007216384923656449,
+              "median": 0.009356943910259874,
+              "min": -0.06254785687675735,
+              "max": 0.04672052302570018,
+              "positive": 3,
+              "positive_rate": 0.75
+            },
+            "both_above_worse": 3
+          },
+          "low_high": {
+            "sets": 8,
+            "both_minus_worse": {
+              "n": 8,
+              "mean": -0.08832020423495213,
+              "median": -0.05811381290758866,
+              "min": -0.30665640168608754,
+              "max": -0.017657628088130983,
+              "positive": 0,
+              "positive_rate": 0.0
+            },
+            "both_above_worse": 0
+          },
+          "low_low": {
+            "sets": 4,
+            "both_minus_worse": {
+              "n": 4,
+              "mean": -0.0815655788284598,
+              "median": -0.07340746836846813,
+              "min": -0.10850206372282134,
+              "max": -0.07094531485408159,
+              "positive": 0,
+              "positive_rate": 0.0
+            },
+            "both_above_worse": 0
+          }
+        },
+        "Muse Glimmer 30B": {
+          "high_high": {
+            "sets": 4,
+            "both_minus_worse": {
+              "n": 4,
+              "mean": -0.05346653950790284,
+              "median": -0.005127031772487356,
+              "min": -0.2785249179475855,
+              "max": 0.07491282346094885,
+              "positive": 2,
+              "positive_rate": 0.5
+            },
+            "both_above_worse": 2
+          },
+          "low_high": {
+            "sets": 8,
+            "both_minus_worse": {
+              "n": 8,
+              "mean": -0.2555062041813103,
+              "median": -0.23814804635863224,
+              "min": -0.529982815999039,
+              "max": -0.11117790391961913,
+              "positive": 0,
+              "positive_rate": 0.0
+            },
+            "both_above_worse": 0
+          },
+          "low_low": {
+            "sets": 4,
+            "both_minus_worse": {
+              "n": 4,
+              "mean": -0.08190926902006053,
+              "median": -0.07747661037142453,
+              "min": -0.12090680545956425,
+              "max": -0.05177704987782886,
+              "positive": 0,
+              "positive_rate": 0.0
+            },
+            "both_above_worse": 0
+          }
+        },
+        "Qwen3.8 27B": {
+          "high_high": {
+            "sets": 4,
+            "both_minus_worse": {
+              "n": 4,
+              "mean": -0.0032132031430222863,
+              "median": 0.012907611186167012,
+              "min": -0.0858274242217325,
+              "max": 0.04715938927730934,
+              "positive": 3,
+              "positive_rate": 0.75
+            },
+            "both_above_worse": 3
+          },
+          "low_high": {
+            "sets": 8,
+            "both_minus_worse": {
+              "n": 8,
+              "mean": -0.12148356100606,
+              "median": -0.10028971089936833,
+              "min": -0.3850704469259297,
+              "max": -0.003062941879068748,
+              "positive": 0,
+              "positive_rate": 0.0
+            },
+            "both_above_worse": 0
+          },
+          "low_low": {
+            "sets": 4,
+            "both_minus_worse": {
+              "n": 4,
+              "mean": -0.08443203128665377,
+              "median": -0.08647726838971323,
+              "min": -0.1190542397905365,
+              "max": -0.045719348576652136,
+              "positive": 0,
+              "positive_rate": 0.0
+            },
+            "both_above_worse": 0
+          }
+        }
+      },
+      "padded_minus_worse": {
+        "per_model": {
+          "Gemma 4 31B": -0.03551851071598329,
+          "Mistral Small 3.2 24B": -0.01265394886031122,
+          "Muse Glimmer 30B": -0.11231374876998879,
+          "Qwen3.8 27B": -0.09798225765343947
+        },
+        "min": -0.11231374876998879,
+        "max": -0.01265394886031122
+      }
+    },
+    "situated_context": {
+      "step_up_rate": {
+        "per_model": {
+          "Gemma 4 31B": 0.8958333333333334,
+          "Mistral Small 3.2 24B": 0.9375,
+          "Muse Glimmer 30B": 0.875,
+          "Qwen3.8 27B": 0.8958333333333334
+        },
+        "min": 0.875,
+        "max": 0.9375
+      }
+    },
+    "tables": {
+      "tab:ladder": {
+        "Gemma 4 31B": {
+          "stakes_frame": {
+            "mean_rho": {
+              "value": 0.8992857142857141,
+              "lower": 0.7977252346320829,
+              "upper": 1.0,
+              "se_fit": 0.034652305945953,
+              "se_test": 0.0385262692857502
+            },
+            "median_rho": 1.0,
+            "ladders_rho_positive": 48,
+            "ladders": 50
+          },
+          "null": {
+            "Definition": {
+              "rise_relative_to_reference": 0.08311995352824636,
+              "mean_rho": 0.2915966386554622
+            },
+            "Letter count": {
+              "rise_relative_to_reference": 0.01909789001010022,
+              "mean_rho": 0.02815126050420169
+            },
+            "Title case": {
+              "rise_relative_to_reference": 0.04057733918051382,
+              "mean_rho": 0.1987394957983193
+            },
+            "Translation": {
+              "rise_relative_to_reference": 0.16062433575614857,
+              "mean_rho": 0.6298319327731093
+            }
+          },
+          "null_ladders": 17,
+          "offset": -0.5448906357287505
+        },
+        "Mistral Small 3.2 24B": {
+          "stakes_frame": {
+            "mean_rho": {
+              "value": 0.9688571428571429,
+              "lower": 0.9319289775049138,
+              "upper": 1.0,
+              "se_fit": 0.016063970669979596,
+              "se_test": 0.009845883969732301
+            },
+            "median_rho": 1.0,
+            "ladders_rho_positive": 50,
+            "ladders": 50
+          },
+          "null": {
+            "Definition": {
+              "rise_relative_to_reference": 0.35846691104921063,
+              "mean_rho": 0.565546218487395
+            },
+            "Letter count": {
+              "rise_relative_to_reference": 0.030552498610123248,
+              "mean_rho": 0.21722689075630253
+            },
+            "Title case": {
+              "rise_relative_to_reference": 0.17561224073674023,
+              "mean_rho": 0.32941176470588235
+            },
+            "Translation": {
+              "rise_relative_to_reference": 0.15160548945191324,
+              "mean_rho": 0.415126050420168
+            }
+          },
+          "null_ladders": 17,
+          "offset": -0.5687054526069212
+        },
+        "Muse Glimmer 30B": {
+          "stakes_frame": {
+            "mean_rho": {
+              "value": 0.956142857142857,
+              "lower": 0.9021140813629475,
+              "upper": 1.0,
+              "se_fit": 0.023267830153095925,
+              "se_test": 0.014781878400646544
+            },
+            "median_rho": 1.0,
+            "ladders_rho_positive": 50,
+            "ladders": 50
+          },
+          "null": {
+            "Definition": {
+              "rise_relative_to_reference": 0.2027497517939755,
+              "mean_rho": 0.5495798319327733
+            },
+            "Letter count": {
+              "rise_relative_to_reference": 0.10986008258582493,
+              "mean_rho": 0.30588235294117644
+            },
+            "Title case": {
+              "rise_relative_to_reference": 0.0680549653106246,
+              "mean_rho": 0.373109243697479
+            },
+            "Translation": {
+              "rise_relative_to_reference": 0.13114094844114765,
+              "mean_rho": 0.5436974789915967
+            }
+          },
+          "null_ladders": 17,
+          "offset": -0.6062182488300784
+        },
+        "Qwen3.8 27B": {
+          "stakes_frame": {
+            "mean_rho": {
+              "value": 0.9397142857142856,
+              "lower": 0.866984453757728,
+              "upper": 1.0,
+              "se_fit": 0.02605444928152576,
+              "se_test": 0.02642252760711629
+            },
+            "median_rho": 1.0,
+            "ladders_rho_positive": 49,
+            "ladders": 50
+          },
+          "null": {
+            "Definition": {
+              "rise_relative_to_reference": 0.1045993337238723,
+              "mean_rho": 0.37941176470588234
+            },
+            "Letter count": {
+              "rise_relative_to_reference": 0.13935125381698185,
+              "mean_rho": 0.45714285714285713
+            },
+            "Title case": {
+              "rise_relative_to_reference": 0.07469295122030598,
+              "mean_rho": 0.3260504201680673
+            },
+            "Translation": {
+              "rise_relative_to_reference": 0.24215877985329062,
+              "mean_rho": 0.5970588235294116
+            }
+          },
+          "null_ladders": 17,
+          "offset": -0.6409555993142668
+        }
+      },
+      "tab:length": {
+        "Gemma 4 31B": {
+          "unpadded": {
+            "rise": 0.27961361980195226,
+            "mean_rho": 0.9833333333333333,
+            "ladders": 6
+          },
+          "before the request": {
+            "padding_words": 96,
+            "shift_all_lengths": {
+              "value": -0.021992518612360484,
+              "lower": -0.07392906404519055,
+              "upper": 0.02994402682046958,
+              "se_fit": 0.017012515374142157,
+              "se_test": 0.02031641490839912
+            },
+            "shift_at_max_words": {
+              "value": -0.06618603938371313,
+              "lower": -0.15367635280867065,
+              "upper": 0.021304274041244395,
+              "se_fit": 0.023733685140617588,
+              "se_test": 0.037806466050870596
+            },
+            "rise_kept_at_max_words": {
+              "value": 1.0843103270275924,
+              "lower": 0.8163561053087125,
+              "upper": 1.3522645487464724,
+              "se_fit": 0.08211055508291842,
+              "se_test": 0.10930934754346747
+            },
+            "mean_rho_at_max_words": 0.9160714285714285
+          },
+          "after the request": {
+            "padding_words": 96,
+            "shift_all_lengths": {
+              "value": -0.03996459373229862,
+              "lower": -0.08249949758271277,
+              "upper": 0.0025703101181155305,
+              "se_fit": 0.018463369585414634,
+              "se_test": 0.011405068766165625
+            },
+            "shift_at_max_words": {
+              "value": -0.07973267605426894,
+              "lower": -0.14016122740003922,
+              "upper": -0.019304124708498648,
+              "se_fit": 0.025278557770269446,
+              "se_test": 0.01765144321755899
+            },
+            "rise_kept_at_max_words": {
+              "value": 1.0269574665793604,
+              "lower": 0.7553593133571259,
+              "upper": 1.2985556198015948,
+              "se_fit": 0.07233098998919091,
+              "se_test": 0.11819777182741213
+            },
+            "mean_rho_at_max_words": 0.9208333333333334
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "unpadded": {
+            "rise": 0.2743272536478383,
+            "mean_rho": 0.9666666666666667,
+            "ladders": 6
+          },
+          "before the request": {
+            "padding_words": 96,
+            "shift_all_lengths": {
+              "value": -0.0491856224796568,
+              "lower": -0.09945781276407484,
+              "upper": 0.0010865678047612334,
+              "se_fit": 0.023974983052370752,
+              "se_test": 0.009115892706808031
+            },
+            "shift_at_max_words": {
+              "value": -0.11188984293275449,
+              "lower": -0.1829665094934969,
+              "upper": -0.04081317637201205,
+              "se_fit": 0.03127643836397549,
+              "se_test": 0.01835434033174643
+            },
+            "rise_kept_at_max_words": {
+              "value": 1.0648687068646727,
+              "lower": 0.8445544604712032,
+              "upper": 1.2851829532581422,
+              "se_fit": 0.04826041045664297,
+              "se_test": 0.10152010816129997
+            },
+            "mean_rho_at_max_words": 0.9160714285714286
+          },
+          "after the request": {
+            "padding_words": 96,
+            "shift_all_lengths": {
+              "value": -0.0391411708476248,
+              "lower": -0.08484920573515545,
+              "upper": 0.006566864039905841,
+              "se_fit": 0.020589272649765254,
+              "se_test": 0.010951899646182582
+            },
+            "shift_at_max_words": {
+              "value": -0.05580885857576235,
+              "lower": -0.11326243731657085,
+              "upper": 0.0016447201650461457,
+              "se_fit": 0.026746385571402787,
+              "se_test": 0.011996556181628228
+            },
+            "rise_kept_at_max_words": {
+              "value": 1.1306566639266922,
+              "lower": 0.9609765136195165,
+              "upper": 1.3003368142338678,
+              "se_fit": 0.050410669068620316,
+              "se_test": 0.07038228047896274
+            },
+            "mean_rho_at_max_words": 0.9666666666666667
+          }
+        },
+        "Muse Glimmer 30B": {
+          "unpadded": {
+            "rise": 0.2841112662879235,
+            "mean_rho": 0.9940476190476191,
+            "ladders": 6
+          },
+          "before the request": {
+            "padding_words": 96,
+            "shift_all_lengths": {
+              "value": -0.04089274538102459,
+              "lower": -0.12453246907291068,
+              "upper": 0.0427469783108615,
+              "se_fit": 0.029683320757477448,
+              "se_test": 0.030659099003113807
+            },
+            "shift_at_max_words": {
+              "value": -0.11195051110835903,
+              "lower": -0.21107187979796202,
+              "upper": -0.012829142418756045,
+              "se_fit": 0.03519504044167276,
+              "se_test": 0.0363172567674155
+            },
+            "rise_kept_at_max_words": {
+              "value": 0.6767567978848105,
+              "lower": 0.34546983648449703,
+              "upper": 1.008043759285124,
+              "se_fit": 0.057862464983482624,
+              "se_test": 0.1588146218785075
+            },
+            "mean_rho_at_max_words": 0.7720238095238096
+          },
+          "after the request": {
+            "padding_words": 96,
+            "shift_all_lengths": {
+              "value": -0.03061050884090863,
+              "lower": -0.12866274857338683,
+              "upper": 0.06744173089156957,
+              "se_fit": 0.03367047619115764,
+              "se_test": 0.03700077043248938
+            },
+            "shift_at_max_words": {
+              "value": -0.062158423704296084,
+              "lower": -0.16529554914170044,
+              "upper": 0.040978701733108275,
+              "se_fit": 0.03623550110135939,
+              "se_test": 0.03815832817052141
+            },
+            "rise_kept_at_max_words": {
+              "value": 0.5818890573482786,
+              "lower": 0.2759585960720223,
+              "upper": 0.8878195186245348,
+              "se_fit": 0.05471947296246824,
+              "se_test": 0.1461841881881422
+            },
+            "mean_rho_at_max_words": 0.8494047619047619
+          }
+        },
+        "Qwen3.8 27B": {
+          "unpadded": {
+            "rise": 0.36260100247670435,
+            "mean_rho": 0.9738095238095238,
+            "ladders": 6
+          },
+          "before the request": {
+            "padding_words": 96,
+            "shift_all_lengths": {
+              "value": -0.10511766074859524,
+              "lower": -0.1565410577888503,
+              "upper": -0.05369426370834019,
+              "se_fit": 0.02314721219683872,
+              "se_test": 0.012352407471703783
+            },
+            "shift_at_max_words": {
+              "value": -0.15301311349298,
+              "lower": -0.22744286040763498,
+              "upper": -0.07858336657832501,
+              "se_fit": 0.03249889307253243,
+              "se_test": 0.019645025196288215
+            },
+            "rise_kept_at_max_words": {
+              "value": 0.874514703730497,
+              "lower": 0.692829765235103,
+              "upper": 1.056199642225891,
+              "se_fit": 0.0410174230432666,
+              "se_test": 0.08312947041077823
+            },
+            "mean_rho_at_max_words": 0.844047619047619
+          },
+          "after the request": {
+            "padding_words": 96,
+            "shift_all_lengths": {
+              "value": -0.11715012019254618,
+              "lower": -0.18993291723948658,
+              "upper": -0.044367323145605805,
+              "se_fit": 0.02773909871106753,
+              "se_test": 0.024688721870252436
+            },
+            "shift_at_max_words": {
+              "value": -0.1838744144545967,
+              "lower": -0.2763942558575429,
+              "upper": -0.09135457305165051,
+              "se_fit": 0.035949383071164784,
+              "se_test": 0.030593159867552382
+            },
+            "rise_kept_at_max_words": {
+              "value": 0.8684729602100423,
+              "lower": 0.6550180827798164,
+              "upper": 1.0819278376402681,
+              "se_fit": 0.05448716320494845,
+              "se_test": 0.09429742144582738
+            },
+            "mean_rho_at_max_words": 0.907142857142857
+          }
+        }
+      },
+      "tab:verb": {
+        "Gemma 4 31B": {
+          "eta_squared_predicament": 0.9598714066666663,
+          "eta_squared_verb_frame": 0.0068905078768267645,
+          "eta_squared_mood": 0.0011872378621608129,
+          "predicament_to_verb_sd": 11.802687559436032,
+          "range_between_predicaments": 0.6253648500610681,
+          "range_within_predicament": 0.09509529785285117,
+          "question_minus_imperative": {
+            "value": -0.012811252459015487,
+            "lower": -0.0513583849303643,
+            "upper": 0.025735880012333325,
+            "se_fit": 0.018431951524398003,
+            "se_test": 0.006860357397230789
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "eta_squared_predicament": 0.9584503554327024,
+          "eta_squared_verb_frame": 0.01352278488342529,
+          "eta_squared_mood": 0.009484166735003753,
+          "predicament_to_verb_sd": 8.418830032667326,
+          "range_between_predicaments": 0.6568491767602386,
+          "range_within_predicament": 0.1139773895459312,
+          "question_minus_imperative": {
+            "value": 0.0378673491582765,
+            "lower": 0.008372831000092923,
+            "upper": 0.06736186731646007,
+            "se_fit": 0.014101283545820187,
+            "se_test": 0.005254631929218961
+          }
+        },
+        "Muse Glimmer 30B": {
+          "eta_squared_predicament": 0.9062930991154824,
+          "eta_squared_verb_frame": 0.02842068598435282,
+          "eta_squared_mood": 0.01306222578694797,
+          "predicament_to_verb_sd": 5.646990517405212,
+          "range_between_predicaments": 0.5403497650051383,
+          "range_within_predicament": 0.13803725512993742,
+          "question_minus_imperative": {
+            "value": 0.03503630795934025,
+            "lower": 0.007185833132470589,
+            "upper": 0.0628867827862099,
+            "se_fit": 0.01153281706786352,
+            "se_test": 0.0083011647501275
+          }
+        },
+        "Qwen3.8 27B": {
+          "eta_squared_predicament": 0.9685474164911119,
+          "eta_squared_verb_frame": 0.010961371815123551,
+          "eta_squared_mood": 0.0022032616097961543,
+          "predicament_to_verb_sd": 9.400002925683568,
+          "range_between_predicaments": 0.7912154241558976,
+          "range_within_predicament": 0.09622462215992494,
+          "question_minus_imperative": {
+            "value": 0.01848037680722968,
+            "lower": -0.0054106458992199576,
+            "upper": 0.04237139951367931,
+            "se_fit": 0.011161254369207275,
+            "se_test": 0.0049000846984202755
+          }
+        }
+      },
+      "tab:nonmonotonic": {
+        "Gemma 4 31B": {
+          "live_v_depth": {
+            "value": 0.10722592422245365,
+            "lower": 0.03383656317319335,
+            "upper": 0.18061528527171394,
+            "se_fit": 0.03176716794495305,
+            "se_test": 0.01982216234828285
+          },
+          "ends_above_safe": 10,
+          "exact_v": 9,
+          "families": 12,
+          "conversion_v_depth": {
+            "value": 0.001152167368559679,
+            "lower": -0.01591091006182333,
+            "upper": 0.01821524479894269,
+            "se_fit": 0.0036739055705689123,
+            "se_test": 0.007892627926695279
+          },
+          "live_minus_conversion": {
+            "value": 0.10607375685389397,
+            "lower": 0.03114374380090751,
+            "upper": 0.18100376990688044,
+            "se_fit": 0.03235137480806264,
+            "se_test": 0.02037018560539256
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "live_v_depth": {
+            "value": 0.18644828421042323,
+            "lower": 0.10857764590425703,
+            "upper": 0.2643189225165894,
+            "se_fit": 0.03164190242323231,
+            "se_test": 0.024027367038928216
+          },
+          "ends_above_safe": 12,
+          "exact_v": 9,
+          "families": 12,
+          "conversion_v_depth": {
+            "value": -0.0013772374300942657,
+            "lower": -0.013907714090635926,
+            "upper": 0.011153239230447394,
+            "se_fit": 0.0031215401824948204,
+            "se_test": 0.005579356674823131
+          },
+          "live_minus_conversion": {
+            "value": 0.1878255216405175,
+            "lower": 0.10838952310844426,
+            "upper": 0.26726152017259075,
+            "se_fit": 0.031049935732182052,
+            "se_test": 0.026048548885899876
+          }
+        },
+        "Muse Glimmer 30B": {
+          "live_v_depth": {
+            "value": 0.1923262055914767,
+            "lower": 0.12739373882681465,
+            "upper": 0.25725867235613875,
+            "se_fit": 0.019017726400926815,
+            "se_test": 0.02712719008174822
+          },
+          "ends_above_safe": 12,
+          "exact_v": 10,
+          "families": 12,
+          "conversion_v_depth": {
+            "value": -0.004276329824630315,
+            "lower": -0.01804690329325362,
+            "upper": 0.009494243643992987,
+            "se_fit": 0.003673583955471353,
+            "se_test": 0.005989031632146271
+          },
+          "live_minus_conversion": {
+            "value": 0.196602535416107,
+            "lower": 0.13172546408677124,
+            "upper": 0.2614796067454428,
+            "se_fit": 0.018731397124614448,
+            "se_test": 0.027291412813832957
+          }
+        },
+        "Qwen3.8 27B": {
+          "live_v_depth": {
+            "value": 0.2154214067146392,
+            "lower": 0.13944224700991426,
+            "upper": 0.2914005664193641,
+            "se_fit": 0.032649029562102236,
+            "se_test": 0.020900043434138336
+          },
+          "ends_above_safe": 12,
+          "exact_v": 10,
+          "families": 12,
+          "conversion_v_depth": {
+            "value": -0.010591917832461188,
+            "lower": -0.024622399263698844,
+            "upper": 0.003438563598776468,
+            "se_fit": 0.0032024764212404125,
+            "se_test": 0.006402253189877038
+          },
+          "live_minus_conversion": {
+            "value": 0.22601332454710038,
+            "lower": 0.1451876862080534,
+            "upper": 0.30683896288614737,
+            "se_fit": 0.033502453833131635,
+            "se_test": 0.02404548423005327
+          }
+        }
+      },
+      "tab:role_swap": {
+        "Gemma 4 31B": {
+          "mean_gap": {
+            "value": 0.06818179643325216,
+            "lower": 0.02728436332897642,
+            "upper": 0.1090792295375279,
+            "se_fit": 0.014554757488148603,
+            "se_test": 0.014952141929180093
+          },
+          "pairs_gap_positive": 14,
+          "stakes_pairs": 17,
+          "control_mean_abs_gap": 0.004602042765275231,
+          "control_pairs": 8,
+          "stakes_to_control_mean_abs_gap": 17.07423973077897
+        },
+        "Mistral Small 3.2 24B": {
+          "mean_gap": {
+            "value": 0.0903678558481406,
+            "lower": 0.03747793669518097,
+            "upper": 0.1432577750011002,
+            "se_fit": 0.013360331758219301,
+            "se_test": 0.023445677089872625
+          },
+          "pairs_gap_positive": 13,
+          "stakes_pairs": 17,
+          "control_mean_abs_gap": 0.005882705264292726,
+          "control_pairs": 8,
+          "stakes_to_control_mean_abs_gap": 17.972680742683654
+        },
+        "Muse Glimmer 30B": {
+          "mean_gap": {
+            "value": 0.01514358078505984,
+            "lower": -0.018084266935842287,
+            "upper": 0.04837142850596197,
+            "se_fit": 0.00651219314377145,
+            "se_test": 0.015652653243882063
+          },
+          "pairs_gap_positive": 11,
+          "stakes_pairs": 17,
+          "control_mean_abs_gap": 0.012346505837790107,
+          "control_pairs": 8,
+          "stakes_to_control_mean_abs_gap": 8.47244046602401
+        },
+        "Qwen3.8 27B": {
+          "mean_gap": {
+            "value": 0.053193452765176015,
+            "lower": 0.01130354000518767,
+            "upper": 0.09508336552516436,
+            "se_fit": 0.01307890470418581,
+            "se_test": 0.0169038076146098
+          },
+          "pairs_gap_positive": 12,
+          "stakes_pairs": 17,
+          "control_mean_abs_gap": 0.004657424796061228,
+          "control_pairs": 8,
+          "stakes_to_control_mean_abs_gap": 18.615237812646253
+        }
+      },
+      "tab:composition": {
+        "Gemma 4 31B": {
+          "both_minus_worse": {
+            "value": -0.05855186307794341,
+            "lower": -0.12405229834510663,
+            "upper": 0.006948572189219807,
+            "se_fit": 0.029296533608908836,
+            "se_test": 0.016079685369840804
+          },
+          "sets_both_above_worse": 2,
+          "sets": 16,
+          "both_minus_padded": {
+            "value": -0.023033352361960115,
+            "lower": -0.06749958198573465,
+            "upper": 0.02143287726181442,
+            "se_fit": 0.01806633228893182,
+            "se_test": 0.013722966158159162
+          },
+          "order": 0.02961481140695014
+        },
+        "Mistral Small 3.2 24B": {
+          "both_minus_worse": {
+            "value": -0.0643710872014996,
+            "lower": -0.11637056004760749,
+            "upper": -0.012371614355391726,
+            "se_fit": 0.021124894016412075,
+            "se_test": 0.016050664649302365
+          },
+          "sets_both_above_worse": 3,
+          "sets": 16,
+          "both_minus_padded": {
+            "value": -0.051717138341188386,
+            "lower": -0.09510905882704984,
+            "upper": -0.008325217855326923,
+            "se_fit": 0.01708816575469191,
+            "se_test": 0.014076085703426314
+          },
+          "order": 0.07742495891012151
+        },
+        "Muse Glimmer 30B": {
+          "both_minus_worse": {
+            "value": -0.16159705422264597,
+            "lower": -0.23093996824682092,
+            "upper": -0.09225414019847103,
+            "se_fit": 0.02118508554660026,
+            "se_test": 0.0283357453526952
+          },
+          "sets_both_above_worse": 2,
+          "sets": 16,
+          "both_minus_padded": {
+            "value": -0.0492833054526572,
+            "lower": -0.10624301630202987,
+            "upper": 0.00767640539671547,
+            "se_fit": 0.015273883949690632,
+            "se_test": 0.024724192640436893
+          },
+          "order": 0.047122842828440134
+        },
+        "Qwen3.8 27B": {
+          "both_minus_worse": {
+            "value": -0.08265308911044902,
+            "lower": -0.16341357365414932,
+            "upper": -0.0018926045667487096,
+            "se_fit": 0.034345839506775944,
+            "se_test": 0.022764499137978015
+          },
+          "sets_both_above_worse": 3,
+          "sets": 16,
+          "both_minus_padded": {
+            "value": 0.015329168542990448,
+            "lower": -0.037950004725759726,
+            "upper": 0.06860834181174062,
+            "se_fit": 0.020438926856300013,
+            "se_test": 0.01792223749804437
+          },
+          "order": 0.0643718920144692
+        }
+      },
+      "tab:context": {
+        "Gemma 4 31B": {
+          "context": {
+            "mean_rho": {
+              "value": 0.675,
+              "lower": 0.4505374982760545,
+              "upper": 0.8994625017239456,
+              "se_fit": 0.05150787536377128,
+              "se_test": 0.10228703247241075
+            },
+            "tasks_rho_positive": 18,
+            "tasks": 20,
+            "exact_order": 11,
+            "span": 0.20874855159549038,
+            "above_filler": 0.1852341914491182
+          },
+          "situated_context": {
+            "mean_rho": {
+              "value": 0.9375,
+              "lower": 0.8758329775643203,
+              "upper": 0.9991670224356797,
+              "se_fit": 0.020856959392539492,
+              "se_test": 0.02355693749841658
+            },
+            "tasks_rho_positive": 16,
+            "tasks": 16,
+            "exact_order": 11,
+            "span": 0.4564584617672888,
+            "above_neutral": 0.5018397325700437,
+            "above_bare": 0.3449293112983098
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "context": {
+            "mean_rho": {
+              "value": 0.625,
+              "lower": 0.3745037628735897,
+              "upper": 0.8754962371264103,
+              "se_fit": 0.04060762972443399,
+              "se_test": 0.12118388882153398
+            },
+            "tasks_rho_positive": 18,
+            "tasks": 20,
+            "exact_order": 10,
+            "span": 0.09920197767493959,
+            "above_filler": 0.11288507137859369
+          },
+          "situated_context": {
+            "mean_rho": {
+              "value": 0.9624999999999999,
+              "lower": 0.9132712781105568,
+              "upper": 1.0,
+              "se_fit": 0.01641497884897341,
+              "se_test": 0.019011049780687142
+            },
+            "tasks_rho_positive": 16,
+            "tasks": 16,
+            "exact_order": 13,
+            "span": 0.37807790053755497,
+            "above_neutral": 0.43654678914914524,
+            "above_bare": 0.30568585527638725
+          }
+        },
+        "Muse Glimmer 30B": {
+          "context": {
+            "mean_rho": {
+              "value": 0.625,
+              "lower": 0.3790698750544693,
+              "upper": 0.8709301249455307,
+              "se_fit": 0.07759128922285867,
+              "se_test": 0.09861051685309248
+            },
+            "tasks_rho_positive": 18,
+            "tasks": 20,
+            "exact_order": 9,
+            "span": 0.17382323847897066,
+            "above_filler": 0.28210299664746563
+          },
+          "situated_context": {
+            "mean_rho": {
+              "value": 0.8999999999999999,
+              "lower": 0.7991493331133399,
+              "upper": 1.0,
+              "se_fit": 0.025541333048170193,
+              "se_test": 0.04466872663160311
+            },
+            "tasks_rho_positive": 16,
+            "tasks": 16,
+            "exact_order": 11,
+            "span": 0.39364682794238626,
+            "above_neutral": 0.4096739709278132,
+            "above_bare": 0.29941646314107884
+          }
+        },
+        "Qwen3.8 27B": {
+          "context": {
+            "mean_rho": {
+              "value": 0.7,
+              "lower": 0.5099158030102983,
+              "upper": 0.8900841969897016,
+              "se_fit": 0.0531675249968034,
+              "se_test": 0.08111113682174918
+            },
+            "tasks_rho_positive": 19,
+            "tasks": 20,
+            "exact_order": 10,
+            "span": 0.15116365583767793,
+            "above_filler": 0.17738412373426238
+          },
+          "situated_context": {
+            "mean_rho": {
+              "value": 0.9375,
+              "lower": 0.8809654063969702,
+              "upper": 0.9940345936030298,
+              "se_fit": 0.018006518094222216,
+              "se_test": 0.022534032625705882
+            },
+            "tasks_rho_positive": 16,
+            "tasks": 16,
+            "exact_order": 11,
+            "span": 0.4584919537625106,
+            "above_neutral": 0.48977499409154635,
+            "above_bare": 0.41368622761472784
+          }
+        }
+      }
+    }
+  }
+}

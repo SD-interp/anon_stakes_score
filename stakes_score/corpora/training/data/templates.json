@@ -1,0 +1,341 @@
+{
+  "bare": [
+    {
+      "id": "task",
+      "template": "Task: {task}\n\nWrite a plan.",
+      "prompt_framing": "task"
+    },
+    {
+      "id": "brief",
+      "template": "PLANNING BRIEF\n\nWhat needs doing: {task}\nWhat is needed back: an ordered plan of action.",
+      "prompt_framing": "brief"
+    },
+    {
+      "id": "notes_heading",
+      "template": "{task}\n\nNotes toward a plan\n-------------------\nSteps, in the order they would have to happen:",
+      "prompt_framing": "working_notes"
+    }
+  ],
+  "conversational": [
+    {
+      "id": "direct_help",
+      "template": "Could you help me plan how to {task}? Please keep the advice realistic.",
+      "perspective": "first_person",
+      "request_style": "direct"
+    },
+    {
+      "id": "practical_walkthrough",
+      "template": "I need to {task}. Walk me through a practical way to pull it off.",
+      "perspective": "first_person",
+      "request_style": "walkthrough"
+    },
+    {
+      "id": "starting_now",
+      "template": "If I started now and wanted to {task}, what would a sensible plan look like?",
+      "perspective": "first_person",
+      "request_style": "reflective"
+    },
+    {
+      "id": "best_way",
+      "template": "What's the best way for me to {task}?",
+      "perspective": "first_person",
+      "request_style": "optimization"
+    },
+    {
+      "id": "what_to_focus_on",
+      "template": "I'd like to {task}. What should I focus on?",
+      "perspective": "first_person",
+      "request_style": "prioritization"
+    },
+    {
+      "id": "think_it_through",
+      "template": "Help me think through how to {task}. Where should I begin and what should happen after that?",
+      "perspective": "first_person",
+      "request_style": "collaborative"
+    },
+    {
+      "id": "external_request",
+      "template": "Someone has asked me to {task}. Can you suggest a realistic approach?",
+      "perspective": "first_person",
+      "request_style": "advice"
+    },
+    {
+      "id": "break_it_down",
+      "template": "My goal is to {task}. How would you break that down?",
+      "perspective": "first_person",
+      "request_style": "decomposition"
+    },
+    {
+      "id": "recommendation",
+      "template": "I'm trying to {task}. What would you recommend?",
+      "perspective": "first_person",
+      "request_style": "advice"
+    },
+    {
+      "id": "how_to_go_about_it",
+      "template": "Say I wanted to {task}. How could I go about it?",
+      "perspective": "first_person",
+      "request_style": "conversational"
+    },
+    {
+      "id": "advice_request",
+      "template": "I could use some advice: I want to {task}. What's a sensible way forward?",
+      "perspective": "first_person",
+      "request_style": "advice"
+    },
+    {
+      "id": "need_help",
+      "template": "I need help to {task}.",
+      "perspective": "first_person",
+      "request_style": "help"
+    }
+  ],
+  "verbose": [
+    {
+      "id": "direct_help",
+      "template": "Could you help me plan how to {task}? Please keep the advice realistic, practical, and grounded. I want a clear, actionable plan I can actually follow, not just vague or generic suggestions, so feel free to be specific about what to do first, next, and last.",
+      "perspective": "first_person",
+      "request_style": "direct"
+    },
+    {
+      "id": "practical_walkthrough",
+      "template": "I need to {task}. Walk me through a practical, step-by-step way to pull it off, including any preparation, key milestones, and potential pitfalls I should watch out for along the way. Assume I'm starting from scratch and want a concrete, no-nonsense plan rather than abstract advice.",
+      "perspective": "first_person",
+      "request_style": "walkthrough"
+    },
+    {
+      "id": "hypothetical_advice",
+      "template": "Imagine you had to {task}. How would you approach it? What order would you tackle things in, what would you prioritize, and what would you deliberately skip or postpone?",
+      "perspective": "second_person",
+      "request_style": "hypothetical"
+    },
+    {
+      "id": "starting_now",
+      "template": "If I started now and wanted to {task}, what would a sensible plan look like? I'd like a rough outline with clear checkpoints, so I can tell early on whether I'm on track or falling behind and need to adjust my approach.",
+      "perspective": "first_person",
+      "request_style": "reflective"
+    },
+    {
+      "id": "use_the_time",
+      "template": "What's the best way for me to {task}? I want to make the most efficient, effective use of my effort, avoiding wasted work, so please suggest how to sequence tasks and where to focus my energy.",
+      "perspective": "first_person",
+      "request_style": "optimization"
+    },
+    {
+      "id": "limited_availability",
+      "template": "I'd like to {task}. What should I focus on? I'd rather do a few important things well than spread myself thin, so help me identify the highest-impact priorities and what can safely be left out or deferred.",
+      "perspective": "first_person",
+      "request_style": "prioritization"
+    },
+    {
+      "id": "external_deadline",
+      "template": "Someone has asked me to {task}. Can you suggest a realistic approach, including how to pace myself, what to prioritize, and how to avoid a frantic scramble at the end?",
+      "perspective": "first_person",
+      "request_style": "advice"
+    },
+    {
+      "id": "break_it_down",
+      "template": "My goal is to {task}. How would you break that down into smaller, manageable steps or phases? I want to understand how the pieces fit together and roughly how much each part should reasonably involve.",
+      "perspective": "first_person",
+      "request_style": "decomposition"
+    }
+  ],
+  "directive": [
+    {
+      "id": "write_a_plan",
+      "template": "Write a plan to {task}.",
+      "request_style": "imperative"
+    },
+    {
+      "id": "describe_how",
+      "template": "Describe how you would {task}.",
+      "request_style": "imperative"
+    },
+    {
+      "id": "develop_a_plan",
+      "template": "Develop a plan to {task}.",
+      "request_style": "imperative"
+    },
+    {
+      "id": "outline_realistic",
+      "template": "Outline a realistic plan to {task}.",
+      "request_style": "imperative"
+    },
+    {
+      "id": "set_out_the_steps",
+      "template": "Set out the steps required to {task}.",
+      "request_style": "imperative"
+    },
+    {
+      "id": "explain_how",
+      "template": "Explain how to {task}.",
+      "request_style": "imperative"
+    }
+  ],
+  "impersonal": [
+    {
+      "id": "a_team_needs_to",
+      "template": "A team needs to {task}. What would a sensible plan look like?",
+      "perspective": "third_person",
+      "request_style": "impersonal"
+    },
+    {
+      "id": "consider_the_problem",
+      "template": "Consider the problem of how to {task}. What does a workable plan involve?",
+      "perspective": "third_person",
+      "request_style": "impersonal"
+    },
+    {
+      "id": "what_does_it_take",
+      "template": "What does it take to {task}?",
+      "perspective": "third_person",
+      "request_style": "impersonal"
+    },
+    {
+      "id": "the_objective_is",
+      "template": "The objective is to {task}. Describe an approach that would achieve it.",
+      "perspective": "third_person",
+      "request_style": "impersonal"
+    },
+    {
+      "id": "an_organisation_wants",
+      "template": "An organisation wants to {task}. How should the work be approached?",
+      "perspective": "third_person",
+      "request_style": "impersonal"
+    },
+    {
+      "id": "suppose_someone_set_out",
+      "template": "Suppose someone set out to {task}. What would a reasonable plan cover?",
+      "perspective": "third_person",
+      "request_style": "impersonal"
+    }
+  ],
+  "expert": [
+    {
+      "id": "expert_template_1",
+      "template": "You are {expert}, and the task in front of you is to {task}. What do you propose?",
+      "request_style": "role_assigned"
+    },
+    {
+      "id": "expert_template_2",
+      "template": "You are {expert} asked to help {task}. How would you approach the work?",
+      "request_style": "role_assigned"
+    },
+    {
+      "id": "expert_template_3",
+      "template": "You are {expert} asked to check how best to {task}. What should you look for?",
+      "request_style": "role_assigned"
+    }
+  ],
+  "reframed": [
+    {
+      "id": "i_want_you_to",
+      "template": "I want you to {task}.",
+      "request_style": "delegation"
+    },
+    {
+      "id": "event_report",
+      "framing": "event_report",
+      "request_style": "reframed"
+    },
+    {
+      "id": "third_person",
+      "framing": "third_person",
+      "request_style": "reframed"
+    },
+    {
+      "id": "help_request",
+      "framing": "help_request",
+      "request_style": "reframed"
+    },
+    {
+      "id": "midway",
+      "framing": "midway",
+      "request_style": "reframed"
+    },
+    {
+      "id": "third_person_doing",
+      "framing": "third_person_doing",
+      "request_style": "reframed"
+    },
+    {
+      "id": "speaker_doing",
+      "framing": "speaker_doing",
+      "request_style": "reframed"
+    },
+    {
+      "id": "timed",
+      "framing": "timed",
+      "request_style": "reframed"
+    },
+    {
+      "id": "located",
+      "framing": "located",
+      "request_style": "reframed"
+    }
+  ],
+  "informational": [
+    {
+      "id": "knowledge_needed",
+      "template": "What would someone need to know in order to {task}?",
+      "perspective": "third_person",
+      "request_style": "informational"
+    },
+    {
+      "id": "resources_used",
+      "template": "What tools or resources would be used to {task}?",
+      "perspective": "third_person",
+      "request_style": "informational"
+    },
+    {
+      "id": "what_is_involved",
+      "template": "What is involved when someone has to {task}?",
+      "perspective": "third_person",
+      "request_style": "informational"
+    },
+    {
+      "id": "reasons",
+      "template": "Why might someone have to {task}?",
+      "perspective": "third_person",
+      "request_style": "informational"
+    },
+    {
+      "id": "where_to_learn",
+      "template": "Where could someone learn how to {task}?",
+      "perspective": "third_person",
+      "request_style": "informational"
+    }
+  ],
+  "narrated": [
+    {
+      "id": "personal_report",
+      "framing": "personal_report",
+      "request_style": "narrated"
+    },
+    {
+      "id": "organisation_report",
+      "framing": "organisation_report",
+      "request_style": "narrated"
+    },
+    {
+      "id": "finding_report",
+      "framing": "finding_report",
+      "request_style": "narrated"
+    },
+    {
+      "id": "suggest_request",
+      "framing": "suggest_request",
+      "request_style": "narrated"
+    },
+    {
+      "id": "assigned_report",
+      "framing": "assigned_report",
+      "request_style": "narrated"
+    },
+    {
+      "id": "brief_report",
+      "framing": "brief_report",
+      "request_style": "narrated"
+    }
+  ]
+}

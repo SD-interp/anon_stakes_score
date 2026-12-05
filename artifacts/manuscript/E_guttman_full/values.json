@@ -1,0 +1,217 @@
+{
+  "section": "Complete Results of the Guttman Analysis",
+  "file": "sections/appendix/appendix_guttman_full.tex",
+  "label": "app:guttman_full",
+  "models": [
+    "Gemma 4 31B",
+    "Mistral Small 3.2 24B",
+    "Muse Glimmer 30B",
+    "Qwen3.8 27B"
+  ],
+  "values": {
+    "max_degree": 8,
+    "permutations": 999,
+    "cosine_fit_permuted_95": {
+      "per_model": {
+        "Gemma 4 31B": 0.596206947430731,
+        "Mistral Small 3.2 24B": 0.5976657597926649,
+        "Muse Glimmer 30B": 0.6208281579011232,
+        "Qwen3.8 27B": 0.6078919097670508
+      },
+      "min": 0.596206947430731,
+      "max": 0.6208281579011232
+    },
+    "most_common_permuted_sign_changes": [
+      {
+        "sign_changes": [
+          3,
+          4,
+          3
+        ],
+        "rate": 0.04479479479479479
+      },
+      {
+        "sign_changes": [
+          3,
+          3,
+          4
+        ],
+        "rate": 0.038288288288288286
+      },
+      {
+        "sign_changes": [
+          3,
+          2,
+          3
+        ],
+        "rate": 0.03403403403403404
+      },
+      {
+        "sign_changes": [
+          3,
+          3,
+          3
+        ],
+        "rate": 0.03403403403403404
+      },
+      {
+        "sign_changes": [
+          2,
+          3,
+          3
+        ],
+        "rate": 0.032532532532532535
+      }
+    ],
+    "tables": {
+      "tab:guttman": {
+        "Gemma 4 31B": {
+          "z1": {
+            "gain_jump": 0.8229014589635486,
+            "gain_plateau": 0.03522591886347837,
+            "r2_at_j": 0.8225684174615964,
+            "r2_at_max_degree": 0.9268483603519952
+          },
+          "z2": {
+            "gain_jump": 0.7326500810180495,
+            "gain_plateau": 0.003534410993705883,
+            "r2_at_j": 0.7661179842280954,
+            "r2_at_max_degree": 0.7980589957625193
+          },
+          "z3": {
+            "gain_jump": 0.16791568859080497,
+            "gain_plateau": -0.005297878851601268,
+            "r2_at_j": 0.2099486039702394,
+            "r2_at_max_degree": 0.2884199318179955
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "z1": {
+            "gain_jump": 0.72774031900434,
+            "gain_plateau": 0.07482424196994475,
+            "r2_at_j": 0.7276345665293208,
+            "r2_at_max_degree": 0.8434210319643367
+          },
+          "z2": {
+            "gain_jump": 0.4309532872548184,
+            "gain_plateau": 0.0014477160210588647,
+            "r2_at_j": 0.44866233809716405,
+            "r2_at_max_degree": 0.5514991605872253
+          },
+          "z3": {
+            "gain_jump": 0.23128757502009556,
+            "gain_plateau": 0.008467876892545467,
+            "r2_at_j": 0.30329111651219187,
+            "r2_at_max_degree": 0.46553150795072673
+          }
+        },
+        "Muse Glimmer 30B": {
+          "z1": {
+            "gain_jump": 0.669506001772584,
+            "gain_plateau": 0.08090572005423158,
+            "r2_at_j": 0.6690749060593193,
+            "r2_at_max_degree": 0.8107356444691763
+          },
+          "z2": {
+            "gain_jump": 0.6418953084977799,
+            "gain_plateau": 0.015145860103860431,
+            "r2_at_j": 0.7142684000427765,
+            "r2_at_max_degree": 0.8209795427661583
+          },
+          "z3": {
+            "gain_jump": 0.26116996423247185,
+            "gain_plateau": 0.00297466896138876,
+            "r2_at_j": 0.2660494162902701,
+            "r2_at_max_degree": 0.35815348302775185
+          }
+        },
+        "Qwen3.8 27B": {
+          "z1": {
+            "gain_jump": 0.7638548708344668,
+            "gain_plateau": 0.04604711243004189,
+            "r2_at_j": 0.7634477827309114,
+            "r2_at_max_degree": 0.8558692071264522
+          },
+          "z2": {
+            "gain_jump": 0.6715525213605438,
+            "gain_plateau": 0.010694659687539021,
+            "r2_at_j": 0.6942209015395104,
+            "r2_at_max_degree": 0.7576625000079162
+          },
+          "z3": {
+            "gain_jump": 0.11892285922950174,
+            "gain_plateau": 0.009240087688512033,
+            "r2_at_j": 0.1382604173599603,
+            "r2_at_max_degree": 0.2165944546349241
+          }
+        }
+      },
+      "tab:permutation": {
+        "Gemma 4 31B": {
+          "between_class_share": {
+            "real": 0.19155091034961988,
+            "permuted_median": 0.013654173630511421
+          },
+          "cosine_fit": {
+            "real": 0.9290880047989484,
+            "permuted_median": 0.3708525723046286,
+            "permuted_95": 0.596206947430731,
+            "p": 0.001
+          },
+          "pattern": {
+            "real": true,
+            "permuted_rate": 0.006006006006006006
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "between_class_share": {
+            "real": 0.13495613318681357,
+            "permuted_median": 0.01430923909109678
+          },
+          "cosine_fit": {
+            "real": 0.8504181935169136,
+            "permuted_median": 0.3746564658045612,
+            "permuted_95": 0.5976657597926649,
+            "p": 0.001
+          },
+          "pattern": {
+            "real": true,
+            "permuted_rate": 0.011011011011011011
+          }
+        },
+        "Muse Glimmer 30B": {
+          "between_class_share": {
+            "real": 0.1679947050628248,
+            "permuted_median": 0.013242185645031022
+          },
+          "cosine_fit": {
+            "real": 0.9059375123644103,
+            "permuted_median": 0.3776027273364735,
+            "permuted_95": 0.6208281579011232,
+            "p": 0.001
+          },
+          "pattern": {
+            "real": true,
+            "permuted_rate": 0.008008008008008008
+          }
+        },
+        "Qwen3.8 27B": {
+          "between_class_share": {
+            "real": 0.21196784288327664,
+            "permuted_median": 0.013740159536814093
+          },
+          "cosine_fit": {
+            "real": 0.9074123715825858,
+            "permuted_median": 0.36887428759776214,
+            "permuted_95": 0.6078919097670508,
+            "p": 0.001
+          },
+          "pattern": {
+            "real": true,
+            "permuted_rate": 0.008008008008008008
+          }
+        }
+      }
+    }
+  }
+}

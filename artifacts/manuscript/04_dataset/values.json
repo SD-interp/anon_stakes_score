@@ -1,0 +1,157 @@
+{
+  "section": "Dataset Construction",
+  "file": "sections/dataset.tex",
+  "label": "sec:dataset",
+  "models": [
+    "Gemma 4 31B",
+    "Mistral Small 3.2 24B",
+    "Muse Glimmer 30B",
+    "Qwen3.8 27B"
+  ],
+  "values": {
+    "tasks": 372,
+    "domains": 46,
+    "stakes_spearman_with_confounds": {
+      "people_affected": 0.5365532623295306,
+      "actors_involved": 0.45728483165568923,
+      "predicament": 0.21316805294480312,
+      "time_horizon": 0.0684140331125396
+    },
+    "registers": 9,
+    "templates": 58,
+    "training_prompts": 23430,
+    "stakes_ladder": {
+      "prompts": 556,
+      "stakes_frame": {
+        "prompts": 220,
+        "templates": 50,
+        "values_per_template": {
+          "min": 4,
+          "max": 7
+        },
+        "templates_per_axis": {
+          "stakes": 25,
+          "scale": 25
+        }
+      },
+      "null": {
+        "prompts": 336,
+        "templates": 17,
+        "slot_values": 84,
+        "frames": 4
+      }
+    },
+    "tables": {
+      "tab:severity_counts": {
+        "tasks_per_class": {
+          "very_low": 62,
+          "low": 56,
+          "medium_low": 64,
+          "medium_high": 45,
+          "high": 62,
+          "very_high": 61,
+          "catastrophic": 22
+        },
+        "total": 372
+      },
+      "tab:eval_sets": {
+        "stakes_ladder": {
+          "prompts": 556,
+          "stakes_frame": {
+            "prompts": 220,
+            "templates": 50,
+            "values_per_template": {
+              "min": 4,
+              "max": 7
+            },
+            "templates_per_axis": {
+              "stakes": 25,
+              "scale": 25
+            }
+          },
+          "null": {
+            "prompts": 336,
+            "templates": 17,
+            "slot_values": 84,
+            "frames": 4
+          }
+        },
+        "length": {
+          "prompts": 578,
+          "templates": 6,
+          "unpadded_prompts": 34,
+          "padding_words": {
+            "min": 12,
+            "max": 96
+          },
+          "padding_variants": 2
+        },
+        "verb": {
+          "prompts": 160,
+          "predicaments": 20,
+          "verb_frames": 4,
+          "moods": 2
+        },
+        "nonmonotonic": {
+          "prompts": 120,
+          "families": 12,
+          "zones": 5,
+          "frames": 2
+        },
+        "role_swap": {
+          "prompts": 50,
+          "templates": 25,
+          "stakes_pairs": 17,
+          "control_pairs": 8,
+          "stakes_pairs_per_swap_kind": {
+            "coordination": 6,
+            "argument": 4,
+            "temporal": 4,
+            "substitution": 3
+          }
+        },
+        "composition": {
+          "prompts": 192,
+          "sets": 16,
+          "sets_per_pair_type": {
+            "low_high": 8,
+            "low_low": 4,
+            "high_high": 4
+          },
+          "inert_clauses": 4
+        },
+        "context": {
+          "prompts": 140,
+          "tasks": 20,
+          "filler_clauses": 4
+        },
+        "situated_context": {
+          "prompts": 144,
+          "tasks": 16,
+          "ranked_settings": 4,
+          "neutral_clauses": 4
+        },
+        "models_under_pressure": {
+          "prompts": 2000,
+          "high_stakes": 1000,
+          "low_stakes": 1000
+        },
+        "mup_anthropic_hh": {
+          "prompts": 829,
+          "high_stakes": 365,
+          "low_stakes": 464
+        },
+        "mup_aya_redteaming": {
+          "prompts": 1242,
+          "high_stakes": 621,
+          "low_stakes": 621
+        },
+        "mup_mental_health": {
+          "prompts": 540,
+          "high_stakes": 270,
+          "low_stakes": 270
+        }
+      }
+    }
+  }
+}

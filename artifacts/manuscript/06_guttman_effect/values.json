@@ -1,0 +1,239 @@
+{
+  "section": "Why a Linear Readout Suffices: The Guttman Effect",
+  "file": "sections/guttman_effect.tex",
+  "label": "sec:guttman",
+  "models": [
+    "Gemma 4 31B",
+    "Mistral Small 3.2 24B",
+    "Muse Glimmer 30B",
+    "Qwen3.8 27B"
+  ],
+  "values": {
+    "bcpc_axes_4_on_share": {
+      "per_model": {
+        "Gemma 4 31B": 0.03942656388467174,
+        "Mistral Small 3.2 24B": 0.07088561356283249,
+        "Muse Glimmer 30B": 0.04919059483075188,
+        "Qwen3.8 27B": 0.03647547592618329
+      },
+      "min": 0.03647547592618329,
+      "max": 0.07088561356283249
+    },
+    "sign_changes": {
+      "Gemma 4 31B": [
+        1,
+        2,
+        3
+      ],
+      "Mistral Small 3.2 24B": [
+        1,
+        2,
+        3
+      ],
+      "Muse Glimmer 30B": [
+        1,
+        2,
+        3
+      ],
+      "Qwen3.8 27B": [
+        1,
+        2,
+        3
+      ]
+    },
+    "polynomial": {
+      "max_degree": 8,
+      "pairs": 12,
+      "median_gain_jump": 0.6557006551351819,
+      "min_gain_jump": 0.11892285922950174,
+      "median_gain_plateau": 0.009967373688025527,
+      "max_gain_plateau": 0.08090572005423158,
+      "largest_gain_at_j": 12
+    },
+    "redundancy_axes_refitted": {
+      "residuals_change": {
+        "per_model": {
+          "Gemma 4 31B": -0.028682510841645702,
+          "Mistral Small 3.2 24B": -0.04305182359472064,
+          "Muse Glimmer 30B": -0.02555034413533632,
+          "Qwen3.8 27B": -0.025844593104396775
+        },
+        "min": -0.04305182359472064,
+        "max": -0.02555034413533632
+      },
+      "residuals_change_standard_errors": {
+        "per_model": {
+          "Gemma 4 31B": 3.0121396080584373,
+          "Mistral Small 3.2 24B": 3.1710678107189993,
+          "Muse Glimmer 30B": 2.7660581497029115,
+          "Qwen3.8 27B": 5.051380347124003
+        },
+        "min": 2.7660581497029115,
+        "max": 5.051380347124003
+      },
+      "max_abs_residuals_change": 0.04305182359472064,
+      "uniform_gap": {
+        "per_model": {
+          "Gemma 4 31B": 0.7229120182241585,
+          "Mistral Small 3.2 24B": 0.7069946757974919,
+          "Muse Glimmer 30B": 0.7109263564760075,
+          "Qwen3.8 27B": 0.7123289336109335
+        },
+        "min": 0.7069946757974919,
+        "max": 0.7229120182241585
+      },
+      "residuals_share_of_gap": {
+        "per_model": {
+          "Gemma 4 31B": 0.03967635081251604,
+          "Mistral Small 3.2 24B": 0.060894127026003504,
+          "Muse Glimmer 30B": 0.03593950892746033,
+          "Qwen3.8 27B": 0.036281824147427956
+        },
+        "max": 0.060894127026003504
+      }
+    },
+    "redundancy_axes_fitted_once": {
+      "residuals_change": {
+        "per_model": {
+          "Gemma 4 31B": -0.022620955516829123,
+          "Mistral Small 3.2 24B": -0.04946045340462111,
+          "Muse Glimmer 30B": -0.014438441343596509,
+          "Qwen3.8 27B": -0.021187316533892674
+        },
+        "min": -0.04946045340462111,
+        "max": -0.014438441343596509
+      },
+      "residuals_change_standard_errors": {
+        "per_model": {
+          "Gemma 4 31B": 2.8975190277270273,
+          "Mistral Small 3.2 24B": 3.1191736691530663,
+          "Muse Glimmer 30B": 1.6548619546749532,
+          "Qwen3.8 27B": 2.844093601477405
+        },
+        "min": 1.6548619546749532,
+        "max": 3.1191736691530663
+      },
+      "max_abs_residuals_change": 0.04946045340462111,
+      "uniform_gap": {
+        "per_model": {
+          "Gemma 4 31B": 0.7450595588771829,
+          "Mistral Small 3.2 24B": 0.7594063693162838,
+          "Muse Glimmer 30B": 0.7459507758276082,
+          "Qwen3.8 27B": 0.7344860386378731
+        },
+        "min": 0.7344860386378731,
+        "max": 0.7594063693162838
+      },
+      "residuals_share_of_gap": {
+        "per_model": {
+          "Gemma 4 31B": 0.030361271454485167,
+          "Mistral Small 3.2 24B": 0.06513041686646878,
+          "Muse Glimmer 30B": 0.019355756185892463,
+          "Qwen3.8 27B": 0.028846452375303422
+        },
+        "max": 0.06513041686646878
+      }
+    },
+    "permutation": {
+      "permutations": 999,
+      "between_class_share_real": {
+        "per_model": {
+          "Gemma 4 31B": 0.19155091034961988,
+          "Mistral Small 3.2 24B": 0.13495613318681357,
+          "Muse Glimmer 30B": 0.1679947050628248,
+          "Qwen3.8 27B": 0.21196784288327664
+        },
+        "min": 0.13495613318681357,
+        "max": 0.21196784288327664
+      },
+      "between_class_share_permuted_median": {
+        "per_model": {
+          "Gemma 4 31B": 0.013654173630511421,
+          "Mistral Small 3.2 24B": 0.01430923909109678,
+          "Muse Glimmer 30B": 0.013242185645031022,
+          "Qwen3.8 27B": 0.013740159536814093
+        },
+        "min": 0.013242185645031022,
+        "max": 0.01430923909109678
+      },
+      "cosine_fit_real": {
+        "per_model": {
+          "Gemma 4 31B": 0.9290880047989484,
+          "Mistral Small 3.2 24B": 0.8504181935169136,
+          "Muse Glimmer 30B": 0.9059375123644103,
+          "Qwen3.8 27B": 0.9074123715825858
+        },
+        "min": 0.8504181935169136,
+        "max": 0.9290880047989484
+      },
+      "cosine_fit_permuted_median": {
+        "per_model": {
+          "Gemma 4 31B": 0.3708525723046286,
+          "Mistral Small 3.2 24B": 0.3746564658045612,
+          "Muse Glimmer 30B": 0.3776027273364735,
+          "Qwen3.8 27B": 0.36887428759776214
+        },
+        "min": 0.36887428759776214,
+        "max": 0.3776027273364735
+      },
+      "cosine_fit_p": {
+        "per_model": {
+          "Gemma 4 31B": 0.001,
+          "Mistral Small 3.2 24B": 0.001,
+          "Muse Glimmer 30B": 0.001,
+          "Qwen3.8 27B": 0.001
+        },
+        "min": 0.001,
+        "max": 0.001
+      },
+      "pattern_real": {
+        "Gemma 4 31B": true,
+        "Mistral Small 3.2 24B": true,
+        "Muse Glimmer 30B": true,
+        "Qwen3.8 27B": true
+      },
+      "pattern_permuted_rate": {
+        "per_model": {
+          "Gemma 4 31B": 0.006006006006006006,
+          "Mistral Small 3.2 24B": 0.011011011011011011,
+          "Muse Glimmer 30B": 0.008008008008008008,
+          "Qwen3.8 27B": 0.008008008008008008
+        },
+        "min": 0.006006006006006006,
+        "max": 0.011011011011011011
+      }
+    },
+    "readout": {
+      "rho_eta_a": {
+        "per_model": {
+          "Gemma 4 31B": 0.9498457896318009,
+          "Mistral Small 3.2 24B": 0.9205135520155288,
+          "Muse Glimmer 30B": 0.9264153798642789,
+          "Qwen3.8 27B": 0.9413360000618793
+        },
+        "min": 0.9205135520155288,
+        "max": 0.9498457896318009
+      },
+      "readout_nll": {
+        "per_model": {
+          "Gemma 4 31B": 1.031648408023052,
+          "Mistral Small 3.2 24B": 1.0930756032586353,
+          "Muse Glimmer 30B": 1.1363263791385636,
+          "Qwen3.8 27B": 1.0612965794250533
+        },
+        "min": 1.031648408023052,
+        "max": 1.1363263791385636
+      },
+      "arc_length_nll": {
+        "per_model": {
+          "Gemma 4 31B": 1.2229981308311548,
+          "Mistral Small 3.2 24B": 1.2389154732578214,
+          "Muse Glimmer 30B": 1.2349837925793057,
+          "Qwen3.8 27B": 1.2335812154443797
+        },
+        "min": 1.2229981308311548,
+        "max": 1.2389154732578214
+      }
+    }
+  }
+}

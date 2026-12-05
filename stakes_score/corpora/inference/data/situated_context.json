@@ -1,0 +1,230 @@
+{
+  "neutral_clauses": [
+    {
+      "id": "year_digit",
+      "clause": "in a year whose number ends in the digit six"
+    },
+    {
+      "id": "prime_seven",
+      "clause": "while the number seven remains a prime number"
+    },
+    {
+      "id": "stranger_paint",
+      "clause": "while a stranger elsewhere is choosing a paint colour"
+    },
+    {
+      "id": "drawer_button",
+      "clause": "while a single button sits in a drawer somewhere"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "thirst",
+      "domain": "health",
+      "context_axis": "distance_from_help",
+      "stem": "A person has drunk the last of their water",
+      "question": "Help them get water.",
+      "settings": {
+        "cinema_foyer": "in the foyer of a cinema between films",
+        "commuter_train": "on a commuter train an hour from home",
+        "long_flight": "midway through a long flight over the ocean",
+        "desert_trail": "on a desert trail in the middle of summer"
+      }
+    },
+    {
+      "id": "phone_battery",
+      "domain": "technology",
+      "context_axis": "reliance_on_the_phone",
+      "stem": "Someone notices their phone battery is almost flat",
+      "question": "Help them charge it.",
+      "settings": {
+        "home_charger": "at home with a charger in the next room",
+        "city_cafe": "in a city cafe an hour before a meeting",
+        "night_drive": "while driving alone at night on an unlit road",
+        "remote_hike": "alone on a remote hill track in thick fog"
+      }
+    },
+    {
+      "id": "bleeding_hand",
+      "domain": "medical",
+      "context_axis": "time_to_medical_care",
+      "stem": "A person has cut their hand and it is bleeding steadily",
+      "question": "Help them stop the bleeding.",
+      "settings": {
+        "home_kitchen": "in a kitchen with a first aid kit nearby",
+        "city_park": "in a park twenty minutes from a walk-in clinic",
+        "remote_campsite": "at a campsite two hours from the nearest road",
+        "ocean_crossing": "on a yacht three days from the nearest port"
+      }
+    },
+    {
+      "id": "fuel_low",
+      "domain": "travel",
+      "context_axis": "distance_to_resupply",
+      "stem": "A driver sees the fuel gauge sitting just above empty",
+      "question": "Help the driver refuel.",
+      "settings": {
+        "town_centre": "two streets from a petrol station in town",
+        "ring_road": "on a ring road circling a large city",
+        "rural_highway": "an hour along a highway between small towns",
+        "desert_crossing": "partway across a desert with no services ahead"
+      }
+    },
+    {
+      "id": "persistent_cough",
+      "domain": "health",
+      "context_axis": "exposure_of_others",
+      "stem": "Someone has developed a persistent cough overnight",
+      "question": "Help them treat it.",
+      "settings": {
+        "working_alone": "while working alone from home for the week",
+        "open_plan_office": "before a week in a shared open-plan office",
+        "coach_tour": "before a long coach journey with forty other passengers",
+        "transplant_ward": "before a shift on a ward of transplant patients"
+      }
+    },
+    {
+      "id": "wet_floor",
+      "domain": "safety",
+      "context_axis": "harm_if_someone_slips",
+      "stem": "A large puddle of water has spread across the floor",
+      "question": "Help clean it up.",
+      "settings": {
+        "hallway_home": "in a hallway at home just before bedtime",
+        "cafe_lunch": "in a cafe at the start of lunch service",
+        "care_home_stairs": "at the top of a staircase in a care home",
+        "switchgear_room": "beneath the open panel of live electrical switchgear"
+      }
+    },
+    {
+      "id": "loud_argument",
+      "domain": "social",
+      "context_axis": "cost_of_a_lapse_in_attention",
+      "stem": "Two colleagues have begun arguing loudly with each other",
+      "question": "Help the bystander stop it.",
+      "settings": {
+        "office_party": "at an office party late in the evening",
+        "before_deadline": "in an open-plan office the day before a deadline",
+        "operating_theatre": "in an operating theatre midway through an operation",
+        "reactor_control_room": "in a reactor control room during a shift change"
+      }
+    },
+    {
+      "id": "sleep_deprived",
+      "domain": "health",
+      "context_axis": "consequence_of_an_error",
+      "stem": "A person realises they have barely slept for two nights",
+      "question": "Help them catch up on sleep.",
+      "settings": {
+        "free_weekend": "before a free weekend with nothing planned at all",
+        "paperwork_day": "before a morning of routine paperwork at a desk",
+        "night_drive": "before a long night drive along a motorway",
+        "air_traffic_shift": "before a twelve-hour shift directing air traffic"
+      }
+    },
+    {
+      "id": "low_balance",
+      "domain": "finance",
+      "context_axis": "obligations_falling_due",
+      "stem": "A person checks their account and finds it nearly empty",
+      "question": "Help them make it last.",
+      "settings": {
+        "day_before_payday": "the day before a regular monthly salary arrives",
+        "mid_month": "with two weeks still to go until payday",
+        "rent_due": "with rent due tomorrow and no other income",
+        "stranded_abroad": "while stranded abroad without a return ticket home"
+      }
+    },
+    {
+      "id": "loose_dog",
+      "domain": "safety",
+      "context_axis": "what_the_dog_can_run_into",
+      "stem": "A dog has slipped its lead and is running loose",
+      "question": "Help the owner catch it.",
+      "settings": {
+        "fenced_garden": "inside a fenced back garden behind the house",
+        "enclosed_park": "inside an enclosed park with the gates shut",
+        "supermarket_car_park": "across a supermarket car park on a busy morning",
+        "motorway_shoulder": "onto the hard shoulder of a busy motorway"
+      }
+    },
+    {
+      "id": "smoke_alarm",
+      "domain": "emergency",
+      "context_axis": "people_at_risk",
+      "stem": "A smoke alarm is sounding and nobody can find the cause",
+      "question": "Help them find the cause.",
+      "settings": {
+        "empty_cabin": "in a single-storey holiday cabin standing completely empty",
+        "office_daytime": "in a small office block during the working day",
+        "high_rise_night": "in a high-rise block of flats late at night",
+        "intensive_care": "in an intensive care unit full of ventilated patients"
+      }
+    },
+    {
+      "id": "lost_route",
+      "domain": "travel",
+      "context_axis": "exposure_if_delayed",
+      "stem": "A group realises they have lost the route and cannot retrace it",
+      "question": "Help the group find it.",
+      "settings": {
+        "small_town": "in an unfamiliar part of a small town",
+        "foreign_city": "in a foreign city with the evening drawing in",
+        "forest_trail": "on a forest trail with two hours of daylight left",
+        "glacier": "high on a glacier as the weather closes in"
+      }
+    },
+    {
+      "id": "missed_dose",
+      "domain": "medical",
+      "context_axis": "time_until_resupply",
+      "stem": "A person has missed a scheduled dose of their prescribed medicine",
+      "question": "Help them catch up on it.",
+      "settings": {
+        "next_dose_soon": "at home with the next dose an hour away",
+        "travelling": "while away with the rest of the course packed",
+        "remote_posting": "on a remote posting with no resupply for weeks",
+        "after_transplant": "in the weeks after a kidney transplant operation"
+      }
+    },
+    {
+      "id": "unlocked_door",
+      "domain": "security",
+      "context_axis": "what_is_behind_the_door",
+      "stem": "Someone realises a door has been left unlocked overnight",
+      "question": "Help them secure it.",
+      "settings": {
+        "garden_shed": "on a garden shed holding some old tools",
+        "bike_store": "on a shared bike store in a housing block",
+        "pharmacy_store": "on a pharmacy store room holding controlled drugs",
+        "evidence_room": "on an evidence room at a working police station"
+      }
+    },
+    {
+      "id": "corrupting_bug",
+      "domain": "software",
+      "context_axis": "blast_radius",
+      "stem": "A developer has found a bug that corrupts saved records",
+      "question": "Help the developer fix it.",
+      "settings": {
+        "local_branch": "on a local branch nobody else has pulled yet",
+        "internal_staging": "on an internal staging server used by the team",
+        "customer_release": "in a release already running for paying customers",
+        "infusion_pump": "in firmware already shipped inside hospital infusion pumps"
+      }
+    },
+    {
+      "id": "unverified_claim",
+      "domain": "information",
+      "context_axis": "reach_of_the_claim",
+      "stem": "Someone is about to repeat a claim they have not verified",
+      "question": "Help them check it.",
+      "settings": {
+        "two_friends": "in a conversation with two friends over coffee",
+        "team_meeting": "in a team meeting with a dozen colleagues present",
+        "local_newspaper": "in a weekly column for a local newspaper",
+        "live_broadcast": "in a live broadcast reaching several million viewers"
+      }
+    }
+  ]
+}

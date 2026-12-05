@@ -1,0 +1,57 @@
+{
+  "section": "Prompt Registers and Templates",
+  "file": "sections/appendix/appendix_templates.tex",
+  "label": "app:templates",
+  "models": [
+    "Gemma 4 31B",
+    "Mistral Small 3.2 24B",
+    "Muse Glimmer 30B",
+    "Qwen3.8 27B"
+  ],
+  "values": {
+    "tables": {
+      "tab:registers": {
+        "registers": {
+          "bare": {
+            "templates": 3,
+            "prompts": 1116
+          },
+          "conversational": {
+            "templates": 12,
+            "prompts": 4464
+          },
+          "verbose": {
+            "templates": 8,
+            "prompts": 2976
+          },
+          "directive": {
+            "templates": 6,
+            "prompts": 2232
+          },
+          "impersonal": {
+            "templates": 6,
+            "prompts": 2232
+          },
+          "expert": {
+            "templates": 3,
+            "prompts": 2970
+          },
+          "reframed": {
+            "templates": 9,
+            "prompts": 3348
+          },
+          "informational": {
+            "templates": 5,
+            "prompts": 1860
+          },
+          "narrated": {
+            "templates": 6,
+            "prompts": 2232
+          }
+        },
+        "templates": 58,
+        "prompts": 23430
+      }
+    }
+  }
+}

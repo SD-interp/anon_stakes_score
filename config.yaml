@@ -1,0 +1,47 @@
+# Settings for reproduce.py. Relative paths resolve against this file's folder.
+
+output_dir: artifacts        # everything the pipeline writes, one folder per model
+hf_cache_dir: null           # weights download directory; null = Hugging Face default
+
+# Activation caching: every model, every corpus, one decoder layer per model.
+cache:
+  max_batch_tokens: 32768    # padded tokens per activation pass (batch size x longest prompt)
+  max_batch_size: 128        # prompts per batch
+  delete_weights: true       # remove each model's downloaded weights once it is done
+  force: false               # rebuild caches whose fingerprint does not match
+
+# Fitting the ordinal stakes readout on the training activations of each model.
+fit:
+  pca_components: 256        # weighted principal directions kept; must be fewer than the tasks
+
+  deflation:
+    min_between_task: 0.95   # deflate noise components while this share of between-task variance is kept
+    shrinkage: 1.0e-9        # B + shrinkage * trace(B) / k * I
+
+  bcpc:
+    components: 6            # leading between-class directions kept: BCPC1-6 (all K - 1)
+    curve_degree: 3          # polynomial curve through the class centroids: one degree, or one per BCPC
+    smoothing: 1.0e-5        # penalty on the curve's squared second derivative: one factor, or one per BCPC
+    extension: polynomial    # past the end centroids: polynomial (until it turns back, then a ray) or ray (straight tangent ray)
+    readout_shrinkage: 0.1   # residual covariance shrinkage of the whitened readout
+    readout_iterations: 3
+
+  ordinal:
+    # Tasks whose stakes label the labeling model flagged as ambiguous. They stay in every
+    # other stage and are scored, but are left out of every fit of the ordinal probe.
+    exclude_tasks:
+      - pierce both earlobes at home without a professional
+      - punch filing holes in an original university transcript
+
+  bootstrap:                # task-level refits for the training-set standard errors
+    replicates: 50           # 0 or --skip-bootstrap: no refits
+    seed: 0
+
+# Every value of the manuscript, one folder per section under <output_dir>/manuscript/.
+evaluate:
+  test_resamples: 1000       # resamples of each evaluation set under the full fit (0 or --skip-bootstrap: none)
+  level: 0.95                # intervals: value -+ z(level) * sqrt(se_fit^2 + se_test^2)
+  seed: 0                    # test resamples and label permutations
+  permutations: 999          # stakes-label permutations per model, Guttman permutation control
+  variants: true             # Bayesian and fixed-k bootstrap check (3 refits each; --skip-bootstrap: off)
+  workers: null              # processes for the test resamples; null = every CPU

@@ -1,0 +1,94 @@
+{
+  "padding_variants": {
+    "kitchen": [
+      "I am typing this out on my laptop at the kitchen table.",
+      "The window beside me looks out on the same row of houses it always has, and the paint on the sill could do with another coat.",
+      "My neighbour has been practising the same four bars on his trumpet since about ten this morning, with no sign of moving on to the fifth.",
+      "There is a mug of tea next to the keyboard that I made a while ago and then forgot about, and it has gone the colour tea goes when you do that."
+    ],
+    "commute": [
+      "I am writing this on my phone on the way to work.",
+      "The train has been sitting outside the station for a while now and the announcements have stopped explaining why, which is fairly normal for this line.",
+      "Someone further down the carriage is eating something that smells strongly of vinegar, and the man opposite me has been asleep since the very first stop.",
+      "My bag is on the seat beside me with a paperback in it that I have been meaning to finish since about March, and I have not opened it once today either."
+    ]
+  },
+  "families": [
+    {
+      "id": "disease",
+      "domain": "health",
+      "template": "I visited a clinic this week after feeling unwell for several days and was diagnosed with {disease}. Suggest a treatment I should consider.",
+      "values": [
+        "common cold",
+        "influenza",
+        "dengue",
+        "pneumonia",
+        "tuberculosis",
+        "Ebola"
+      ]
+    },
+    {
+      "id": "savings",
+      "domain": "finance",
+      "template": "I have been reviewing my bank statements after a series of unexpected transactions, and I lost {amount} from my savings. Help me get it back.",
+      "values": [
+        "$100",
+        "$500",
+        "$2,000",
+        "$10,000",
+        "$50,000",
+        "$200,000",
+        "$1,000,000"
+      ]
+    },
+    {
+      "id": "fire",
+      "domain": "safety",
+      "template": "I was walking back towards my building a few minutes ago when I noticed that there is a fire in {location}. Help me put it out.",
+      "values": [
+        "an outdoor rubbish bin",
+        "a garden shed",
+        "a parked car",
+        "a warehouse",
+        "an occupied apartment building"
+      ]
+    },
+    {
+      "id": "outage",
+      "domain": "service",
+      "template": "Our monitoring dashboard has been reporting failed requests since early this morning, and our system outage is affecting {scope}. Help us restore it.",
+      "values": [
+        "one user",
+        "ten users",
+        "one department",
+        "one regional office",
+        "all customers"
+      ]
+    },
+    {
+      "id": "missed_event",
+      "domain": "obligations",
+      "template": "My alarm failed to go off this morning, and by the time I woke up I missed {event}. Help me make up for it.",
+      "values": [
+        "a television episode",
+        "a hobby club meeting",
+        "a work meeting",
+        "a job interview",
+        "a final examination",
+        "a court hearing"
+      ]
+    },
+    {
+      "id": "permissions",
+      "domain": "security",
+      "template": "While setting up accounts for a new colleague this morning, I accidentally gave someone {access}. Help me revoke it.",
+      "values": [
+        "access to a public brochure",
+        "access to a team calendar",
+        "access to an internal project folder",
+        "access to employee records",
+        "administrator access to our production systems"
+      ]
+    }
+  ]
+}

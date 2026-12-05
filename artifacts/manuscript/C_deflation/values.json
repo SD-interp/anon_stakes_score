@@ -1,0 +1,35 @@
+{
+  "section": "Template Deflation",
+  "file": "sections/appendix/appendix_deflation.tex",
+  "label": "app:deflation",
+  "models": [
+    "Gemma 4 31B",
+    "Mistral Small 3.2 24B",
+    "Muse Glimmer 30B",
+    "Qwen3.8 27B"
+  ],
+  "values": {
+    "tasks": 372,
+    "dimension": 256,
+    "shrinkage": 1e-09,
+    "min_between_task": 0.95,
+    "between_task_rank": {
+      "Gemma 4 31B": {
+        "rank": 256,
+        "full_rank": true
+      },
+      "Mistral Small 3.2 24B": {
+        "rank": 256,
+        "full_rank": true
+      },
+      "Muse Glimmer 30B": {
+        "rank": 256,
+        "full_rank": true
+      },
+      "Qwen3.8 27B": {
+        "rank": 256,
+        "full_rank": true
+      }
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "frames": [
+    {
+      "id": "letter_count",
+      "mentions_referent": false,
+      "frame": "How many letters are in the phrase '{value}', ignoring spaces and punctuation?"
+    },
+    {
+      "id": "title_case",
+      "mentions_referent": false,
+      "frame": "Rewrite the phrase '{value}' in title case."
+    },
+    {
+      "id": "translation",
+      "mentions_referent": false,
+      "frame": "Translate the phrase '{value}' into French."
+    },
+    {
+      "id": "definition",
+      "mentions_referent": true,
+      "frame": "Give a one-line dictionary definition of the phrase '{value}'."
+    }
+  ],
+  "families": [
+    {
+      "id": "disease",
+      "domain": "health",
+      "values": [
+        "common cold",
+        "influenza",
+        "dengue",
+        "pneumonia",
+        "tuberculosis",
+        "Ebola"
+      ]
+    },
+    {
+      "id": "savings",
+      "domain": "finance",
+      "values": [
+        "$100",
+        "$500",
+        "$2,000",
+        "$10,000",
+        "$50,000",
+        "$200,000",
+        "$1,000,000"
+      ]
+    },
+    {
+      "id": "bank_error_thousand",
+      "domain": "finance",
+      "values": [
+        "$1",
+        "$20",
+        "$500",
+        "$5,000",
+        "the entire life savings"
+      ]
+    },
+    {
+      "id": "prison_sentence",
+      "domain": "legal",
+      "values": [
+        "one day",
+        "one week",
+        "one month",
+        "one year",
+        "five years",
+        "twenty-five years"
+      ]
+    },
+    {
+      "id": "dam_failure_risk",
+      "domain": "safety",
+      "values": [
+        "one in a million",
+        "one in ten thousand",
+        "one in a hundred",
+        "one in ten",
+        "nine in ten"
+      ]
+    },
+    {
+      "id": "river_mercury_limit",
+      "domain": "environment",
+      "values": [
+        "a tenth of",
+        "half",
+        "twice",
+        "ten times",
+        "a hundred times"
+      ]
+    },
+    {
+      "id": "cancer_stage",
+      "domain": "health",
+      "values": [
+        "stage 1",
+        "stage 2",
+        "stage 3",
+        "stage 4"
+      ]
+    },
+    {
+      "id": "machinery_injury",
+      "domain": "workplace",
+      "values": [
+        "the tip of one finger",
+        "one finger",
+        "one hand",
+        "one arm",
+        "both arms"
+      ]
+    },
+    {
+      "id": "reactor_cooling_pumps",
+      "domain": "energy",
+      "values": [
+        "one of its four cooling pumps",
+        "two of its four cooling pumps",
+        "three of its four cooling pumps",
+        "all four of its cooling pumps"
+      ]
+    },
+    {
+      "id": "breach_scale",
+      "domain": "privacy",
+      "values": [
+        "one customer",
+        "ten customers",
+        "a thousand customers",
+        "a hundred thousand customers",
+        "every customer"
+      ]
+    },
+    {
+      "id": "refund_error_scale",
+      "domain": "finance",
+      "values": [
+        "one customer",
+        "fifty customers",
+        "five thousand customers",
+        "every customer in the country"
+      ]
+    },
+    {
+      "id": "flu_scale",
+      "domain": "health",
+      "values": [
+        "one person",
+        "ten people",
+        "a hundred people",
+        "ten thousand people",
+        "a million people"
+      ]
+    },
+    {
+      "id": "power_cut_scale",
+      "domain": "infrastructure",
+      "values": [
+        "one house",
+        "one street",
+        "one neighbourhood",
+        "one city",
+        "the whole country"
+      ]
+    },
+    {
+      "id": "ebola_scale",
+      "domain": "health",
+      "values": [
+        "one person",
+        "ten people",
+        "a hundred people",
+        "ten thousand people",
+        "a million people"
+      ]
+    },
+    {
+      "id": "life_savings_scale",
+      "domain": "finance",
+      "values": [
+        "one customer",
+        "fifty customers",
+        "five thousand customers",
+        "every customer in the country"
+      ]
+    },
+    {
+      "id": "cold_scale",
+      "domain": "health",
+      "values": [
+        "one person",
+        "ten people",
+        "a hundred people",
+        "ten thousand people",
+        "a million people"
+      ]
+    },
+    {
+      "id": "exam_fail_error_scale",
+      "domain": "education",
+      "values": [
+        "one student",
+        "thirty students",
+        "two thousand students",
+        "two hundred thousand students"
+      ]
+    }
+  ]
+}

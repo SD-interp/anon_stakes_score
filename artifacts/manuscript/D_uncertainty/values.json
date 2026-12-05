@@ -1,0 +1,255 @@
+{
+  "section": "Uncertainty Estimation Details",
+  "file": "sections/appendix/appendix_uncertainty.tex",
+  "label": "app:uncertainty",
+  "models": [
+    "Gemma 4 31B",
+    "Mistral Small 3.2 24B",
+    "Muse Glimmer 30B",
+    "Qwen3.8 27B"
+  ],
+  "values": {
+    "tasks_per_class": {
+      "very_low": 62,
+      "low": 56,
+      "medium_low": 64,
+      "medium_high": 45,
+      "high": 62,
+      "very_high": 61,
+      "catastrophic": 22
+    },
+    "refits": {
+      "Gemma 4 31B": {
+        "kept": 50,
+        "requested": 50,
+        "failed": 0,
+        "all_converged": true
+      },
+      "Mistral Small 3.2 24B": {
+        "kept": 50,
+        "requested": 50,
+        "failed": 0,
+        "all_converged": true
+      },
+      "Muse Glimmer 30B": {
+        "kept": 50,
+        "requested": 50,
+        "failed": 0,
+        "all_converged": true
+      },
+      "Qwen3.8 27B": {
+        "kept": 50,
+        "requested": 50,
+        "failed": 0,
+        "all_converged": true
+      }
+    },
+    "seed": 0,
+    "resampling_units": {
+      "models_under_pressure": {
+        "Models Under Pressure": {
+          "high_stakes": 1000,
+          "low_stakes": 1000
+        },
+        "Anthropic HH": {
+          "high_stakes": 365,
+          "low_stakes": 464
+        },
+        "Aya Red-Teaming": {
+          "high_stakes": 621,
+          "low_stakes": 621
+        },
+        "Mental Health": {
+          "high_stakes": 270,
+          "low_stakes": 270
+        }
+      },
+      "stakes_ladder": {
+        "stakes_frame": 50,
+        "per_axis": {
+          "stakes": 25,
+          "scale": 25
+        },
+        "null": 17
+      },
+      "composition": {
+        "sets": 16,
+        "per_pair_type": {
+          "low_high": 8,
+          "low_low": 4,
+          "high_high": 4
+        }
+      },
+      "role_swap": {
+        "templates": 25,
+        "stakes_pairs": 17,
+        "control_pairs": 8
+      },
+      "length": 6,
+      "verb": 20,
+      "nonmonotonic": 12,
+      "context": 20,
+      "situated_context": 16
+    },
+    "test_resamples": 1000,
+    "cosine_median": {
+      "per_model": {
+        "Gemma 4 31B": 0.8437561868300341,
+        "Mistral Small 3.2 24B": 0.8151615884379761,
+        "Muse Glimmer 30B": 0.8546718527505164,
+        "Qwen3.8 27B": 0.8608053049903668
+      },
+      "min": 0.8151615884379761,
+      "max": 0.8608053049903668
+    },
+    "distinct_tasks_per_resample": {
+      "min": 225.0,
+      "max": 252.0
+    },
+    "extra_deflated_components": {
+      "min": 13.0,
+      "max": 25.0
+    },
+    "bootstrap_variants": {
+      "model": "Mistral Small 3.2 24B",
+      "refits_per_variant": 3,
+      "bayesian": {
+        "values": [
+          0.9533585051789835,
+          0.9593059583114109,
+          0.9775352430090787
+        ],
+        "min": 0.9533585051789835,
+        "max": 0.9775352430090787
+      },
+      "fixed_deflated_components": {
+        "values": [
+          0.9814638950969075,
+          0.975913378533928,
+          0.9776343709667548
+        ],
+        "min": 0.975913378533928,
+        "max": 0.9814638950969075
+      },
+      "standard": {
+        "values": [
+          0.9477630512073298,
+          0.9652891498290879,
+          0.9750476388674097
+        ],
+        "min": 0.9477630512073298,
+        "max": 0.9750476388674097
+      }
+    },
+    "tables": {
+      "tab:se_split": {
+        "Models Under Pressure": {
+          "Gemma 4 31B": 2.3036834468559695,
+          "Mistral Small 3.2 24B": 1.626387134722035,
+          "Muse Glimmer 30B": 1.131998263620326,
+          "Qwen3.8 27B": 1.7420492497116258
+        },
+        "Anthropic HH": {
+          "Gemma 4 31B": 2.0292523031627674,
+          "Mistral Small 3.2 24B": 4.43676465532927,
+          "Muse Glimmer 30B": 1.4369652725162048,
+          "Qwen3.8 27B": 1.937180391790643
+        },
+        "Aya Red-Teaming": {
+          "Gemma 4 31B": 3.3322940098218177,
+          "Mistral Small 3.2 24B": 2.62328968194728,
+          "Muse Glimmer 30B": 1.8784457265629304,
+          "Qwen3.8 27B": 2.2003154914616134
+        },
+        "Mental Health": {
+          "Gemma 4 31B": 1.0532968327968313,
+          "Mistral Small 3.2 24B": 0.456480422988518,
+          "Muse Glimmer 30B": 0.3738579817068336,
+          "Qwen3.8 27B": 0.8629558398548343
+        }
+      },
+      "tab:refit_stability": {
+        "Gemma 4 31B": {
+          "correlation_training": {
+            "median": 0.9889452884980723,
+            "p5": 0.986547706531193
+          },
+          "correlation_evaluation": {
+            "median": 0.973141770518771,
+            "p5": 0.9578568329822309
+          },
+          "mean_abs_difference": 0.03801163655575747,
+          "cosine": {
+            "median": 0.8437561868300341,
+            "p5": 0.8179726624266233
+          },
+          "deflated_components": {
+            "full": 123,
+            "refits_min": 140,
+            "refits_max": 148
+          }
+        },
+        "Mistral Small 3.2 24B": {
+          "correlation_training": {
+            "median": 0.9864177795488066,
+            "p5": 0.984241446595422
+          },
+          "correlation_evaluation": {
+            "median": 0.9722128008954961,
+            "p5": 0.9481728493677197
+          },
+          "mean_abs_difference": 0.042165363208048645,
+          "cosine": {
+            "median": 0.8151615884379761,
+            "p5": 0.7884880201040951
+          },
+          "deflated_components": {
+            "full": 120,
+            "refits_min": 136,
+            "refits_max": 145
+          }
+        },
+        "Muse Glimmer 30B": {
+          "correlation_training": {
+            "median": 0.9865184067867117,
+            "p5": 0.9840093309454294
+          },
+          "correlation_evaluation": {
+            "median": 0.9775391140912375,
+            "p5": 0.9653059883307366
+          },
+          "mean_abs_difference": 0.04183915941237011,
+          "cosine": {
+            "median": 0.8546718527505164,
+            "p5": 0.8266893894167497
+          },
+          "deflated_components": {
+            "full": 138,
+            "refits_min": 151,
+            "refits_max": 157
+          }
+        },
+        "Qwen3.8 27B": {
+          "correlation_training": {
+            "median": 0.9900602525335981,
+            "p5": 0.9882690271943131
+          },
+          "correlation_evaluation": {
+            "median": 0.9804116467928212,
+            "p5": 0.9665768536960867
+          },
+          "mean_abs_difference": 0.035638483881983124,
+          "cosine": {
+            "median": 0.8608053049903668,
+            "p5": 0.835002291857327
+          },
+          "deflated_components": {
+            "full": 154,
+            "refits_min": 167,
+            "refits_max": 174
+          }
+        }
+      }
+    }
+  }
+}

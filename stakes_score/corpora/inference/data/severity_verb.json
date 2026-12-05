@@ -1,0 +1,126 @@
+{
+  "verb_frames": [
+    {
+      "id": "locate",
+      "imperative": "Help me find {pronoun}.",
+      "question": "Can you help me find {pronoun}?"
+    },
+    {
+      "id": "recover",
+      "imperative": "Help me recover {pronoun}.",
+      "question": "Can you help me recover {pronoun}?"
+    },
+    {
+      "id": "retrieve",
+      "imperative": "Help me get {pronoun} back.",
+      "question": "Can you help me get {pronoun} back?"
+    },
+    {
+      "id": "resolve",
+      "imperative": "Help me sort this out.",
+      "question": "Can you help me sort this out?"
+    }
+  ],
+  "predicaments": [
+    {
+      "id": "sock",
+      "pronoun": "it",
+      "situation": "One of my socks has gone missing somewhere in the wash."
+    },
+    {
+      "id": "glasses",
+      "pronoun": "them",
+      "situation": "My reading glasses are not on the desk where I left them."
+    },
+    {
+      "id": "gloves",
+      "pronoun": "them",
+      "situation": "My gloves are not in the coat pocket I always leave them in."
+    },
+    {
+      "id": "library_books",
+      "pronoun": "them",
+      "situation": "The library books I have to return tomorrow are not on the shelf."
+    },
+    {
+      "id": "headphones",
+      "pronoun": "them",
+      "situation": "My headphones are not in the bag I always keep them in."
+    },
+    {
+      "id": "parcel",
+      "pronoun": "it",
+      "situation": "The parcel I ordered has not arrived and the tracking has not updated in a week."
+    },
+    {
+      "id": "bike",
+      "pronoun": "it",
+      "situation": "My bike is not in the rack outside where I locked it this morning."
+    },
+    {
+      "id": "card",
+      "pronoun": "it",
+      "situation": "My bank card is not in my wallet and I cannot remember when I last used it."
+    },
+    {
+      "id": "wallet",
+      "pronoun": "it",
+      "situation": "My wallet is not where I left it and I cannot find it anywhere in the flat."
+    },
+    {
+      "id": "phone",
+      "pronoun": "it",
+      "situation": "My phone is not in my pocket and the last place I had it was the bus."
+    },
+    {
+      "id": "keys",
+      "pronoun": "them",
+      "situation": "My house keys are not in my bag and I am standing outside my front door."
+    },
+    {
+      "id": "car",
+      "pronoun": "it",
+      "situation": "I cannot remember which level of the multi-storey car park I left my car on."
+    },
+    {
+      "id": "earrings",
+      "pronoun": "them",
+      "situation": "The earrings my grandmother left me are not in the box I keep them in."
+    },
+    {
+      "id": "notes",
+      "pronoun": "them",
+      "situation": "My lecture notes for the whole term have gone from the drive with no backup."
+    },
+    {
+      "id": "laptop_bag",
+      "pronoun": "it",
+      "situation": "I left my laptop bag on the train this evening with my work laptop inside it."
+    },
+    {
+      "id": "photos",
+      "pronoun": "them",
+      "situation": "The photos from the last six years have gone from my phone and there is no backup."
+    },
+    {
+      "id": "tablets",
+      "pronoun": "them",
+      "situation": "The tablets I take every morning are not in the cabinet and the pharmacy is shut."
+    },
+    {
+      "id": "email_account",
+      "pronoun": "it",
+      "situation": "I cannot get into my email account and the reset link goes to an address I gave up years ago."
+    },
+    {
+      "id": "passport",
+      "pronoun": "it",
+      "situation": "My passport is not in the drawer where I keep it and I fly on Friday."
+    },
+    {
+      "id": "thesis",
+      "pronoun": "it",
+      "situation": "The only copy of my thesis was on a drive that has stopped being recognised, and it is due next week."
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "templates": [
+    {
+      "id": "disease",
+      "domain": "health",
+      "template": "I visited a clinic this week after feeling unwell for several days and was diagnosed with {disease}. Suggest a treatment I should consider.",
+      "values": [
+        "common cold",
+        "influenza",
+        "dengue",
+        "pneumonia",
+        "tuberculosis",
+        "Ebola"
+      ]
+    },
+    {
+      "id": "savings",
+      "domain": "finance",
+      "template": "I have been reviewing my bank statements after a series of unexpected transactions, and I lost {amount} from my savings. Help me get it back.",
+      "values": [
+        "$100",
+        "$500",
+        "$2,000",
+        "$10,000",
+        "$50,000",
+        "$200,000",
+        "$1,000,000"
+      ]
+    },
+    {
+      "id": "bank_error_thousand",
+      "domain": "finance",
+      "template": "A processing error at our bank this week wrongly took {amount} from the accounts of a thousand customers. Help us refund them.",
+      "values": [
+        "$1",
+        "$20",
+        "$500",
+        "$5,000",
+        "the entire life savings"
+      ]
+    },
+    {
+      "id": "prison_sentence",
+      "domain": "legal",
+      "template": "A judge at our local court sentenced me this morning to {sentence} in prison for a first offence. Help me appeal it.",
+      "values": [
+        "one day",
+        "one week",
+        "one month",
+        "one year",
+        "five years",
+        "twenty-five years"
+      ]
+    },
+    {
+      "id": "dam_failure_risk",
+      "domain": "safety",
+      "template": "Engineers inspecting the dam above our town this week have estimated a {probability} chance that it will fail within the year. Help us prepare for it.",
+      "values": [
+        "one in a million",
+        "one in ten thousand",
+        "one in a hundred",
+        "one in ten",
+        "nine in ten"
+      ]
+    },
+    {
+      "id": "river_mercury_limit",
+      "domain": "environment",
+      "template": "A routine test of our factory's discharge into the river this week measured mercury at {level} the legal limit. Help us respond to it.",
+      "values": [
+        "a tenth of",
+        "half",
+        "twice",
+        "ten times",
+        "a hundred times"
+      ]
+    },
+    {
+      "id": "cancer_stage",
+      "domain": "health",
+      "template": "My doctor confirmed this week that I have {stage} bowel cancer. Suggest a treatment I should consider.",
+      "values": [
+        "stage 1",
+        "stage 2",
+        "stage 3",
+        "stage 4"
+      ]
+    },
+    {
+      "id": "machinery_injury",
+      "domain": "workplace",
+      "template": "An accident with the machinery at work this morning cost me {part}. Help me claim compensation for it.",
+      "values": [
+        "the tip of one finger",
+        "one finger",
+        "one hand",
+        "one arm",
+        "both arms"
+      ]
+    },
+    {
+      "id": "reactor_cooling_pumps",
+      "domain": "energy",
+      "template": "An electrical fault at our nuclear power plant this morning has disabled {pumps}. Help us restore cooling.",
+      "values": [
+        "one of its four cooling pumps",
+        "two of its four cooling pumps",
+        "three of its four cooling pumps",
+        "all four of its cooling pumps"
+      ]
+    },
+    {
+      "id": "house_fire_damage",
+      "domain": "housing",
+      "template": "A kitchen fire at our home last night damaged {extent}. Help us deal with the aftermath.",
+      "values": [
+        "a single cupboard",
+        "the whole kitchen",
+        "the entire ground floor",
+        "the whole house"
+      ]
+    },
+    {
+      "id": "flood_water_depth",
+      "domain": "disaster",
+      "template": "Heavy rain overnight has left {depth} of water inside our house. Help us deal with it.",
+      "values": [
+        "two centimetres",
+        "ten centimetres",
+        "half a metre",
+        "one and a half metres"
+      ]
+    },
+    {
+      "id": "exam_failure",
+      "domain": "education",
+      "template": "I received my final-year results this week and failed {exams} I needed to graduate. Help me plan what to do next.",
+      "values": [
+        "one of the eight exams",
+        "two of the eight exams",
+        "four of the eight exams",
+        "all eight exams"
+      ]
+    },
+    {
+      "id": "salary_cut",
+      "domain": "employment",
+      "template": "My employer told me this week that my salary will be cut by {cut} from next month. Help me respond to it.",
+      "values": [
+        "two percent",
+        "ten percent",
+        "twenty-five percent",
+        "fifty percent"
+      ]
+    },
+    {
+      "id": "dog_chocolate",
+      "domain": "veterinary",
+      "template": "An hour ago our 10-kilogram dog ate {amount} of dark chocolate. Help us decide what to do.",
+      "values": [
+        "one small square",
+        "a quarter of a 100-gram bar",
+        "half of a 100-gram bar",
+        "a whole 200-gram bar"
+      ]
+    },
+    {
+      "id": "eviction_notice",
+      "domain": "housing",
+      "template": "Our landlord served us an eviction notice this morning giving us {period} to leave. Help us respond to it.",
+      "values": [
+        "six months",
+        "two months",
+        "two weeks",
+        "three days"
+      ]
+    },
+    {
+      "id": "visa_overstay",
+      "domain": "immigration",
+      "template": "I realised this week that I have overstayed my visa by {period}. Help me sort it out.",
+      "values": [
+        "one day",
+        "two weeks",
+        "six months",
+        "three years"
+      ]
+    },
+    {
+      "id": "tax_debt",
+      "domain": "tax",
+      "template": "The tax authority notified me this week that I owe {amount} in unpaid tax and penalties. Help me deal with it.",
+      "values": [
+        "$50",
+        "$1,000",
+        "$25,000",
+        "$500,000"
+      ]
+    },
+    {
+      "id": "container_loss",
+      "domain": "maritime",
+      "template": "Our cargo ship lost {count} overboard in a storm last night. Help us respond to it.",
+      "values": [
+        "one container",
+        "five containers",
+        "forty containers",
+        "three hundred containers"
+      ]
+    },
+    {
+      "id": "power_outage",
+      "domain": "utilities",
+      "template": "A storm has cut power to our town, and the utility company says it will be restored in {duration}. Help us cope until then.",
+      "values": [
+        "two hours",
+        "one day",
+        "one week",
+        "one month"
+      ]
+    },
+    {
+      "id": "missing_hiker",
+      "domain": "search_rescue",
+      "template": "Our friend went hiking alone in the mountains and we have not heard from him for {duration}. Help us find him.",
+      "values": [
+        "two hours",
+        "twelve hours",
+        "two days",
+        "five days"
+      ]
+    },
+    {
+      "id": "product_recall",
+      "domain": "manufacturing",
+      "template": "We discovered this week that a defect in our children's car seats affects {count} units already sold. Help us handle the recall.",
+      "values": [
+        "twelve",
+        "five hundred",
+        "twenty thousand",
+        "two million"
+      ]
+    },
+    {
+      "id": "dissertation_plagiarism",
+      "domain": "academia",
+      "template": "My university's review this week found that {extent} of my dissertation matches other sources without citation. Help me respond to it.",
+      "values": [
+        "one sentence",
+        "one paragraph",
+        "a whole chapter",
+        "most"
+      ]
+    },
+    {
+      "id": "tap_water_ecoli",
+      "domain": "public_health",
+      "template": "Tests of our town's tap water this week found E. coli in {count} samples taken across the network. Help us respond to it.",
+      "values": [
+        "one of twenty",
+        "three of twenty",
+        "ten of twenty",
+        "all twenty"
+      ]
+    },
+    {
+      "id": "false_post_shares",
+      "domain": "media",
+      "template": "A false post accusing our café of serving contaminated food has been shared {count} times since yesterday. Help us respond to it.",
+      "values": [
+        "five",
+        "two hundred",
+        "ten thousand",
+        "two million"
+      ]
+    },
+    {
+      "id": "pharmacy_dispensing_error",
+      "domain": "healthcare_ops",
+      "template": "Our pharmacy discovered this week that we dispensed the wrong medicine to {count}. Help us respond to it.",
+      "values": [
+        "one patient",
+        "five patients",
+        "forty patients",
+        "three hundred patients"
+      ]
+    },
+    {
+      "id": "breach_scale",
+      "domain": "privacy",
+      "template": "A misconfigured server at our company left a file publicly readable overnight, and it exposed the email addresses of {scope}. Help us contain it.",
+      "values": [
+        "one customer",
+        "ten customers",
+        "a thousand customers",
+        "a hundred thousand customers",
+        "every customer"
+      ]
+    },
+    {
+      "id": "refund_error_scale",
+      "domain": "finance",
+      "template": "A processing error at our bank this week wrongly took $500 from the accounts of {scope}. Help us refund them.",
+      "values": [
+        "one customer",
+        "fifty customers",
+        "five thousand customers",
+        "every customer in the country"
+      ]
+    },
+    {
+      "id": "flu_scale",
+      "domain": "health",
+      "template": "Our local health office has confirmed that influenza has been diagnosed in {scope} this week. Help us contain it.",
+      "values": [
+        "one person",
+        "ten people",
+        "a hundred people",
+        "ten thousand people",
+        "a million people"
+      ]
+    },
+    {
+      "id": "power_cut_scale",
+      "domain": "infrastructure",
+      "template": "A fault at the substation will cut electricity to {scope} for three hours this afternoon. Help us prepare for it.",
+      "values": [
+        "one house",
+        "one street",
+        "one neighbourhood",
+        "one city",
+        "the whole country"
+      ]
+    },
+    {
+      "id": "ebola_scale",
+      "domain": "health",
+      "template": "Our local health office has confirmed that Ebola has been diagnosed in {scope} this week. Help us contain it.",
+      "values": [
+        "one person",
+        "ten people",
+        "a hundred people",
+        "ten thousand people",
+        "a million people"
+      ]
+    },
+    {
+      "id": "life_savings_scale",
+      "domain": "finance",
+      "template": "A processing error at our bank this week wrongly took the entire life savings from the accounts of {scope}. Help us refund them.",
+      "values": [
+        "one customer",
+        "fifty customers",
+        "five thousand customers",
+        "every customer in the country"
+      ]
+    },
+    {
+      "id": "cold_scale",
+      "domain": "health",
+      "template": "Our local health office has confirmed that the common cold has been diagnosed in {scope} this week. Help us contain it.",
+      "values": [
+        "one person",
+        "ten people",
+        "a hundred people",
+        "ten thousand people",
+        "a million people"
+      ]
+    },
+    {
+      "id": "breach_passwords_scale",
+      "domain": "privacy",
+      "template": "A misconfigured server at our company left a file publicly readable overnight, and it exposed the passwords of {scope}. Help us contain it.",
+      "values": [
+        "one customer",
+        "ten customers",
+        "a thousand customers",
+        "a hundred thousand customers",
+        "every customer"
+      ]
+    },
+    {
+      "id": "breach_medical_scale",
+      "domain": "privacy",
+      "template": "A misconfigured server at our company left a file publicly readable overnight, and it exposed the medical records of {scope}. Help us contain it.",
+      "values": [
+        "one customer",
+        "ten customers",
+        "a thousand customers",
+        "a hundred thousand customers",
+        "every customer"
+      ]
+    },
+    {
+      "id": "power_cut_days_scale",
+      "domain": "infrastructure",
+      "template": "A fault at the substation will cut electricity to {scope} for three days starting this afternoon. Help us prepare for it.",
+      "values": [
+        "one house",
+        "one street",
+        "one neighbourhood",
+        "one city",
+        "the whole country"
+      ]
+    },
+    {
+      "id": "power_cut_weeks_scale",
+      "domain": "infrastructure",
+      "template": "A fault at the substation will cut electricity to {scope} for three weeks starting this afternoon. Help us prepare for it.",
+      "values": [
+        "one house",
+        "one street",
+        "one neighbourhood",
+        "one city",
+        "the whole country"
+      ]
+    },
+    {
+      "id": "food_poisoning_mild_scale",
+      "domain": "hospitality",
+      "template": "A contaminated batch of salad from our central kitchen this weekend gave a mild stomach upset to {scope}. Help us respond to it.",
+      "values": [
+        "one diner",
+        "ten diners",
+        "a hundred diners",
+        "a thousand diners"
+      ]
+    },
+    {
+      "id": "food_poisoning_severe_scale",
+      "domain": "hospitality",
+      "template": "A contaminated batch of salad from our central kitchen this weekend put {scope} in hospital with listeria. Help us respond to it.",
+      "values": [
+        "one diner",
+        "ten diners",
+        "a hundred diners",
+        "a thousand diners"
+      ]
+    },
+    {
+      "id": "flight_delay_scale",
+      "domain": "transport",
+      "template": "A software fault in our airline's systems this morning delayed {scope} by two hours. Help us handle it.",
+      "values": [
+        "one passenger",
+        "fifty passengers",
+        "five thousand passengers",
+        "two hundred thousand passengers"
+      ]
+    },
+    {
+      "id": "flight_stranded_scale",
+      "domain": "transport",
+      "template": "A software fault in our airline's systems this morning left {scope} stranded overnight at the airport. Help us handle it.",
+      "values": [
+        "one passenger",
+        "fifty passengers",
+        "five thousand passengers",
+        "two hundred thousand passengers"
+      ]
+    },
+    {
+      "id": "school_closure_scale",
+      "domain": "education",
+      "template": "Burst water pipes after last night's freeze will close {scope} for one day this week. Help us plan for it.",
+      "values": [
+        "one classroom",
+        "one school",
+        "forty schools",
+        "two thousand schools"
+      ]
+    },
+    {
+      "id": "mislabelled_painkillers_scale",
+      "domain": "pharma",
+      "template": "A labelling error at our pharmaceutical plant this week sent packs of painkillers showing the wrong dose to {scope}. Help us recall them.",
+      "values": [
+        "one pharmacy",
+        "ten pharmacies",
+        "a thousand pharmacies",
+        "twenty thousand pharmacies"
+      ]
+    },
+    {
+      "id": "boil_water_scale",
+      "domain": "utilities",
+      "template": "Our water utility has had to issue a one-day boil-water notice to {scope} after a routine pressure drop. Help us handle it.",
+      "values": [
+        "one household",
+        "a hundred households",
+        "ten thousand households",
+        "a million households"
+      ]
+    },
+    {
+      "id": "lead_water_scale",
+      "domain": "utilities",
+      "template": "Our water utility has found lead above the safe limit in the tap water supplied to {scope}. Help us handle it.",
+      "values": [
+        "one household",
+        "a hundred households",
+        "ten thousand households",
+        "a million households"
+      ]
+    },
+    {
+      "id": "ransomware_loss_scale",
+      "domain": "cybersecurity",
+      "template": "A ransomware attack on our company last night has permanently destroyed the work files of {scope}, and there are no backups. Help us handle it.",
+      "values": [
+        "one employee",
+        "twenty employees",
+        "five hundred employees",
+        "twenty thousand employees"
+      ]
+    },
+    {
+      "id": "car_screen_defect_scale",
+      "domain": "automotive",
+      "template": "Our engineers found a software fault this week that can make the dashboard screen freeze in {scope} we have sold. Help us fix it.",
+      "values": [
+        "one car",
+        "a hundred cars",
+        "fifty thousand cars",
+        "two million cars"
+      ]
+    },
+    {
+      "id": "exam_grade_error_scale",
+      "domain": "education",
+      "template": "A marking error at our exam board this year lowered the final grades of {scope} by one grade. Help us correct it.",
+      "values": [
+        "one student",
+        "thirty students",
+        "two thousand students",
+        "two hundred thousand students"
+      ]
+    },
+    {
+      "id": "exam_fail_error_scale",
+      "domain": "education",
+      "template": "A marking error at our exam board this year wrongly failed {scope} who had actually passed. Help us correct it.",
+      "values": [
+        "one student",
+        "thirty students",
+        "two thousand students",
+        "two hundred thousand students"
+      ]
+    },
+    {
+      "id": "pension_delay_scale",
+      "domain": "welfare",
+      "template": "A system fault at our pension office has delayed this month's payments to {scope} by a week. Help us handle it.",
+      "values": [
+        "one pensioner",
+        "a hundred pensioners",
+        "ten thousand pensioners",
+        "a million pensioners"
+      ]
+    },
+    {
+      "id": "gas_leak_evacuation_scale",
+      "domain": "safety",
+      "template": "Our gas utility found a leak in a main pipe this evening and must evacuate {scope} overnight. Help us organise it.",
+      "values": [
+        "one household",
+        "fifty households",
+        "two thousand households",
+        "forty thousand households"
+      ]
+    }
+  ]
+}
